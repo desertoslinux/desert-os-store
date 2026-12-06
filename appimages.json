@@ -219,7 +219,7 @@
         "name": "AI_Music_Studio",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.56/AIMusicStudio-1.0.56.AppImage",
+        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.74/AIMusicStudio-1.0.74.AppImage",
         "icon": "ai_music_studio",
         "category": "AudioVideo"
     },
@@ -411,7 +411,7 @@
         "name": "AbsentMotion",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/Comett1225/AbsentMotion/releases/download/v5.5.0/AbsentMotion-5.5.0-linux-x86_64.AppImage",
+        "url": "https://github.com/Comett1225/AbsentMotion/releases/download/v5.5.1/AbsentMotion-5.5.1-linux-x86_64.AppImage",
         "icon": "absentmotion",
         "category": "AudioVideo"
     },
@@ -528,6 +528,38 @@
         "category": "Development"
     },
     {
+        "name": "AgentLens",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/z7ping/agent-lens/releases/download/v1.0.1/AgentLens-1.0.1-Linux-x86_64.AppImage",
+        "icon": "agentlens",
+        "category": "Development"
+    },
+    {
+        "name": "AgentOp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/macromania/agentop/releases/download/v0.2.0/AgentOp-0.2.0-x86_64.AppImage",
+        "icon": "agentop",
+        "category": "Development"
+    },
+    {
+        "name": "Agent_Campus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mateovalle/agent-campus/releases/download/v0.4.1/Agent.Campus-0.4.1.AppImage",
+        "icon": "agent_campus",
+        "category": "Tools"
+    },
+    {
+        "name": "Agent_Companion",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/DanWahlin/agent-buddy/releases/download/v0.19.0/agent-companion-desktop-0.19.0-linux-x86_64.AppImage",
+        "icon": "agent_companion",
+        "category": "Tools"
+    },
+    {
         "name": "Archive_Manager_7z",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
@@ -550,6 +582,14 @@
         "url": "https://api.ctf.mom/launcher/artifacts/a2e409f70d37602db0c27dd44669eac7eabf3b990d91cf3b34fb8033aa187a2f.AppImage",
         "icon": "ctf.mom",
         "category": "Game"
+    },
+    {
+        "name": "Caesar",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/cesargarridor/caesar/releases/download/v1.0.15/Caesar_1.0.15_amd64.AppImage",
+        "icon": "caesar",
+        "category": "Tools"
     },
     {
         "name": "Cafe.Launcher.Avalonia",
@@ -603,7 +643,7 @@
         "name": "Calsolo",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/DOCKPORT/calsolo/releases/download/v1.1.4/Calsolo-x86_64.AppImage",
+        "url": "https://github.com/DOCKPORT/calsolo/releases/download/v1.2.0/Calsolo-x86_64.AppImage",
         "icon": "calsolo",
         "category": "Office"
     },
@@ -619,7 +659,7 @@
         "name": "Cantus",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/luis314159/cantus-daw/releases/download/v0.1.0-beta.19/Cantus-0.1.0-beta.19-linux-x86_64.AppImage",
+        "url": "https://github.com/luis314159/cantus-daw/releases/download/v0.1.0-beta.20/Cantus-0.1.0-beta.20-linux-x86_64.AppImage",
         "icon": "cantus",
         "category": "AudioVideo"
     },
@@ -651,7 +691,7 @@
         "name": "Caprock",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/dspv/caprock/releases/download/v0.216.1/Caprock_0.216.1_amd64.AppImage",
+        "url": "https://github.com/dspv/caprock/releases/download/v0.219.1/Caprock_0.219.1_amd64.AppImage",
         "icon": "caprock",
         "category": "Development"
     },
@@ -707,7 +747,7 @@
         "name": "Carryover",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/akfaiz/carryover/releases/download/v0.8.1/carryover-0.8.1-linux-amd64.AppImage",
+        "url": "https://github.com/akfaiz/carryover/releases/download/v0.8.2/carryover-0.8.2-linux-amd64.AppImage",
         "icon": "carryover",
         "category": "Game"
     },
@@ -1040,118 +1080,6 @@
         "category": "AudioVideo"
     },
     {
-        "name": "M3U8_Quicker",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Liubsyy/M3U8Quicker/releases/download/1.3.1/M3U8.Quicker_1.3.1_linux_amd64.AppImage",
-        "icon": "m3u8_quicker",
-        "category": "Tools"
-    },
-    {
-        "name": "MAngbandClient",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/mangband/mangband/releases/download/v1.5.3/MAngbandClient-1.5.3-x86_64.AppImage",
-        "icon": "mangbandclient",
-        "category": "Game"
-    },
-    {
-        "name": "MC-707_Toolbox",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Mendo-707/mc707-toolbox/releases/download/v2.1.3/MC-707-Toolbox-linux-x86_64.AppImage",
-        "icon": "mc-707_toolbox",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "MC-Chunk-Get-V3-CLI",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Lateralus138/MC-Chunk-Get-V3-CLI/releases/download/Continuous/mcchunkgetcli-x86_64.AppImage",
-        "icon": "mc-chunk-get-v3-cli",
-        "category": "Tools"
-    },
-    {
-        "name": "MCP2210_Commander",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/bloguetronica/mcp2210-com/releases/download/v1.0.5/MCP2210_Commander-x86_64.AppImage",
-        "icon": "mcp2210_commander",
-        "category": "Development"
-    },
-    {
-        "name": "MCP2210_Configurator",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/bloguetronica/mcp2210-conf/releases/download/v1.0.7/MCP2210_Configurator-x86_64.AppImage",
-        "icon": "mcp2210_configurator",
-        "category": "Development"
-    },
-    {
-        "name": "MCP_Dock",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/folay-git/mcp-dock/releases/download/v1.4.2/MCP.Dock-1.4.2.AppImage",
-        "icon": "mcp_dock",
-        "category": "Development"
-    },
-    {
-        "name": "MDEZ",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/tyleruploads/mdez/releases/download/v0.16.0/MDEZ%2B%2B-x86_64.AppImage",
-        "icon": "mdez",
-        "category": "Tools"
-    },
-    {
-        "name": "MDL",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/MDLlife/MDL/releases/download/v0.27.1/MDL-0.27.1-linux.AppImage",
-        "icon": "mdl",
-        "category": "Network"
-    },
-    {
-        "name": "MEASUR",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/ORNL-AMO/AMO-Tools-Desktop/releases/download/v1.10.0/MEASUR-1.10.0.AppImage",
-        "icon": "measur",
-        "category": "Tools"
-    },
-    {
-        "name": "MIX-agent",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/taitai2661/MIX-agent/releases/download/v0.5.8/MIX-agent-Desktop-Linux-x64.AppImage",
-        "icon": "mix-agent",
-        "category": "Tools"
-    },
-    {
-        "name": "MLV-App",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/ilia3101/MLV-App/releases/download/Qtv1.16/MLVApp.v1.16.Linux.x86_64.AppImage",
-        "icon": "mlv-app",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "MMModern",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/carbiecarbie/MMModern/releases/download/v0.20.1/MMModern-0.20.1-x86_64.AppImage",
-        "icon": "mmmodern",
-        "category": "Game"
-    },
-    {
-        "name": "MMapper",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/MUME/MMapper/releases/download/v26.06.0/MMapper-26.06.0-x86_64.AppImage",
-        "icon": "mmapper",
-        "category": "Tools"
-    },
-    {
         "name": "MailMover",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
@@ -1168,100 +1096,12 @@
         "category": "Office"
     },
     {
-        "name": "Musicalypse",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/tgambet/musicalypse/releases/download/v1.0.0/Musicalypse-1.0.0-x86.AppImage",
-        "icon": "musicalypse",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "Musicott",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/octaviospain/Musicott/releases/download/v1.0.0/Musicott-1.0.0-x86_64.AppImage",
-        "icon": "musicott",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "Muxics",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/rajofearth/muxics/releases/download/v1.0.7/Muxics-1.0.7-x86_64.AppImage",
-        "icon": "muxics",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "My-Honda-Plus-for-desktop",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/enricobattocchi/myhondaplus-desktop/releases/download/2.14.1/My-Honda-Plus-for-desktop-2.14.1-x86_64.AppImage",
-        "icon": "my-honda-plus-for-desktop",
-        "category": "Tools"
-    },
-    {
-        "name": "MyCrypto",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/MyCryptoHQ/MyCrypto/releases/download/1.7.17/linux-x86-64_1.7.17_MyCrypto.AppImage",
-        "icon": "mycrypto",
-        "category": "Office"
-    },
-    {
         "name": "MyMusik",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
         "url": "https://shaggai.net/linux/client/MyMusik.AppImage",
         "icon": "mymusik",
         "category": "AudioVideo"
-    },
-    {
-        "name": "MyPaint",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/mypaint/mypaint/releases/download/v2.0.1/MyPaint-v2.0.1.AppImage",
-        "icon": "mypaint",
-        "category": "Graphics"
-    },
-    {
-        "name": "MyShows_Scrobbler",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/myshowsme/myshows-scrobbler/releases/download/v0.0.18/MyShows-Scrobbler-0.0.18.AppImage",
-        "icon": "myshows_scrobbler",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "MySort",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Alpha-Dev001/MySort/releases/download/v0.1.3/MySort-x86_64.AppImage",
-        "icon": "mysort",
-        "category": "Tools"
-    },
-    {
-        "name": "Myanmar.Glyph.Studio",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Thiha-Lynn/myanmar-glyph-studio/releases/download/v0.13.0/Myanmar.Glyph.Studio-0.13.0.AppImage",
-        "icon": "myanmar.glyph.studio",
-        "category": "Graphics"
-    },
-    {
-        "name": "NCSA_Mosaic",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/AppImageCommunity/NCSA-Mosaic-AppImage/releases/download/1/NCSA_Mosaic-git.6f488cb-x86_64.AppImage",
-        "icon": "ncsa_mosaic",
-        "category": "Network"
-    },
-    {
-        "name": "NEFORUM",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/Neforuss/NEFORUM/releases/download/v1.4.4/NEFORUM-x86_64.AppImage",
-        "icon": "neforum",
-        "category": "Network"
     },
     {
         "name": "Picondo",
@@ -1446,6 +1286,14 @@
         "url": "https://www.budbrain.de/appimage/jsfluffel-x86_64.AppImage",
         "icon": "jsfluffel",
         "category": "Game"
+    },
+    {
+        "name": "jsGasKostenRechner",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://www.budbrain.de/appimage/jsgaskostenrechner-x86_64.AppImage",
+        "icon": "jsgaskostenrechner",
+        "category": "Office"
     },
     {
         "name": "jsNetMonitor",
