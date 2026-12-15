@@ -83,7 +83,7 @@
         "name": "6502-EMULATOR",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/AC6502/AC6502-EMULATOR/releases/download/v3.7.2/ac6502-emulator-3.7.2-linux-x86_64.AppImage",
+        "url": "https://github.com/AC6502/AC6502-EMULATOR/releases/download/v3.8.0/ac6502-emulator-3.8.0-linux-x86_64.AppImage",
         "icon": "6502-emulator",
         "category": "Development"
     },
@@ -131,7 +131,7 @@
         "name": "ACE_Music_V1_Flash",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.2.0/ACE-Music-Linux-x86_64.AppImage",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.2.2/ACE-Music-Linux-x86_64.AppImage",
         "icon": "ace_music_v1_flash",
         "category": "Tools"
     },
@@ -147,7 +147,7 @@
         "name": "ADE",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.144/DAEX-1.2.144-linux-x64.AppImage",
+        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.145/DAEX-1.2.145-linux-x64.AppImage",
         "icon": "ade",
         "category": "Development"
     },
@@ -219,7 +219,7 @@
         "name": "AI_Agent_Session_Center",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.107/ai-agent-session-center-2.10.107-x86_64.AppImage",
+        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.108/ai-agent-session-center-2.10.108-x86_64.AppImage",
         "icon": "ai_agent_session_center",
         "category": "Development"
     },
@@ -251,7 +251,7 @@
         "name": "AI_Music_Studio",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.123/AIMusicStudio-1.0.123.AppImage",
+        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.132/AIMusicStudio-1.0.132.AppImage",
         "icon": "ai_music_studio",
         "category": "AudioVideo"
     },
@@ -323,7 +323,7 @@
         "name": "APIWeave",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/Kaysharp42/apiweave/releases/download/v1.5.0/APIWeave-1.5.0-linux-x86_64.AppImage",
+        "url": "https://github.com/Kaysharp42/apiweave/releases/download/v1.5.1/APIWeave-1.5.1-linux-x86_64.AppImage",
         "icon": "apiweave",
         "category": "Development"
     },
@@ -358,22 +358,6 @@
         "url": "https://github.com/aphototool/A-Photo-Tool-Libre/releases/download/v1.0.7-1/aphototoollibre_1.0.7-1_x86_64.AppImage",
         "icon": "aphototoollibre",
         "category": "Graphics"
-    },
-    {
-        "name": "AQW_Lodestar",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/andreassolli/aqw-lodestar/releases/download/v1.4.0/AQW-Lodestar-1.4.0-x86_64.AppImage",
-        "icon": "aqw_lodestar",
-        "category": "Game"
-    },
-    {
-        "name": "ARAnyM",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/aranym/aranym/releases/download/ARANYM_2_1_0/ARAnyM-JIT-x86_64-2.1.0.AppImage",
-        "icon": "aranym",
-        "category": "Tools"
     },
     {
         "name": "Archive_Manager_7z",
@@ -480,12 +464,404 @@
         "category": "Office"
     },
     {
+        "name": "FileTerm",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/St0ff3l/fileterm/releases/download/v2.3.4/FileTerm-2.3.4-linux-x86_64.AppImage",
+        "icon": "fileterm",
+        "category": "Tools"
+    },
+    {
+        "name": "File_Commander",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/VioletGiraffe/file-commander/releases/download/2.0.0/FileCommander.arm64.AppImage",
+        "icon": "file_commander",
+        "category": "Office"
+    },
+    {
+        "name": "Filegram",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/filegram/filegram-desktop/releases/download/v0.2.12/Filegram-x86_64.AppImage",
+        "icon": "filegram",
+        "category": "Tools"
+    },
+    {
         "name": "Filen",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
         "url": "https://cdn.filen.io/desktop/release/filen_x86_64.AppImage",
         "icon": "filen",
         "category": "Tools"
+    },
+    {
+        "name": "Filepad",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ryanhossain9797/filepad/releases/download/v0.1.59/Filepad-x86_64.AppImage",
+        "icon": "filepad",
+        "category": "Tools"
+    },
+    {
+        "name": "Files.fm_Sync",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/filesfm/Sync/releases/download/v3.16.48/files_fm_sync-3.16.48.AppImage",
+        "icon": "files.fm_sync",
+        "category": "Tools"
+    },
+    {
+        "name": "Filey",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/MarkAPaley/filey/releases/download/v3.5.4.0/filey-3.5.4.0-x86_64.AppImage",
+        "icon": "filey",
+        "category": "Tools"
+    },
+    {
+        "name": "Filmulator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/CarVac/filmulator-gui/releases/download/v0.12.0/Filmulator-x86_64.AppImage",
+        "icon": "filmulator",
+        "category": "Graphics"
+    },
+    {
+        "name": "FireMinipro",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Jartza/fireminipro/releases/download/v0.1.0/FireMinipro-0.1.0-x86_64.AppImage",
+        "icon": "fireminipro",
+        "category": "Development"
+    },
+    {
+        "name": "FireVoice",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/fabwaseem/firevoice/releases/download/v2.0.3/FireVoice_2.0.3_amd64.AppImage",
+        "icon": "firevoice",
+        "category": "Office"
+    },
+    {
+        "name": "Firefox",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Firefox-Appimage/releases/download/firefox-beta/firefox-beta-163.0.r20261214090436-x86_64.AppImage",
+        "icon": "firefox",
+        "category": "Network"
+    },
+    {
+        "name": "Firefox_Beta",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Firefox-Appimage/releases/download/firefox-beta/firefox-beta-163.0.r20261214090436-x86_64.AppImage",
+        "icon": "firefox_beta",
+        "category": "Network"
+    },
+    {
+        "name": "Firefox_ESR",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Firefox-Appimage/releases/download/firefox-beta/firefox-beta-163.0.r20261214090436-x86_64.AppImage",
+        "icon": "firefox_esr",
+        "category": "Network"
+    },
+    {
+        "name": "Firefox_Nightly",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Firefox-Appimage/releases/download/firefox-beta/firefox-beta-163.0.r20261214090436-x86_64.AppImage",
+        "icon": "firefox_nightly",
+        "category": "Network"
+    },
+    {
+        "name": "Firelink",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/nimbold/Firelink/releases/download/v1.6.1/Firelink-1.6.1-x86_64.AppImage",
+        "icon": "firelink",
+        "category": "Tools"
+    },
+    {
+        "name": "Firestudio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Flowdesktech/firestudio/releases/download/v2.3.0/Firestudio-2.3.0-Linux-x86_64.AppImage",
+        "icon": "firestudio",
+        "category": "Development"
+    },
+    {
+        "name": "FitGirl-Repacks-Downloader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/csdgamage/FitGirl-Repacks-Downloader/releases/download/v1.1.1/FR-Downloader-1.1.1-linux-x86_64.AppImage",
+        "icon": "fitgirl-repacks-downloader",
+        "category": "Network"
+    },
+    {
+        "name": "Fit_File_Viewer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Nick2bad4u/FitFileViewer/releases/download/v30.0.3/Fit-File-Viewer-appimage-x86_64-30.0.3.AppImage",
+        "icon": "fit_file_viewer",
+        "category": "Tools"
+    },
+    {
+        "name": "Fjord",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/jhtjernsmo/fjord/releases/download/v0.2.32/Fjord_0.2.32_amd64.AppImage",
+        "icon": "fjord",
+        "category": "Office"
+    },
+    {
+        "name": "FjordLauncher",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/unmojang/FjordLauncher/releases/download/12.0.0.0/FjordLauncher-Linux-x86_64.AppImage",
+        "icon": "fjordlauncher",
+        "category": "Game"
+    },
+    {
+        "name": "FlClash",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.AppImage",
+        "icon": "flclash",
+        "category": "Network"
+    },
+    {
+        "name": "FlacCompagnon",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/craft-and-code/FlacCompagnon/releases/download/v0.11.0/FlacCompagnon-App_0.11.0_x86_64.AppImage",
+        "icon": "flaccompagnon",
+        "category": "Tools"
+    },
+    {
+        "name": "Flac_Cast",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vicemora97/flac-cast/releases/download/v1.1.2/Flac-Cast-Linux-x86_64.AppImage",
+        "icon": "flac_cast",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "FlashForgeUI-Electron",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Parallel-7/FlashForgeUI-Electron/releases/download/v1.0.6/FlashForgeUI-1.0.6.AppImage",
+        "icon": "flashforgeui-electron",
+        "category": "Tools"
+    },
+    {
+        "name": "FlashGBX",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Lesserkuma/FlashGBX/releases/download/5.2.1/FlashGBX-5.2.1_Linux-x86_64.AppImage",
+        "icon": "flashgbx",
+        "category": "Game"
+    },
+    {
+        "name": "Flashback",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/WeirdCatAFK/Flashback/releases/download/v0.6.1/Flashback-0.6.1.AppImage",
+        "icon": "flashback",
+        "category": "Tools"
+    },
+    {
+        "name": "FlatCAM_EVO",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/MariusAdrian88/FlatCAM_Evo/releases/download/v1.14/FlatCAM_EVO-v1.14-linux-x86_64.AppImage",
+        "icon": "flatcam_evo",
+        "category": "Development"
+    },
+    {
+        "name": "FlatSiteBuilder",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Artanidos/FlatSiteBuilder/releases/download/v1.5.4/FlatSiteBuilder-Linux-x86_64-1.5.4.AppImage",
+        "icon": "flatsitebuilder",
+        "category": "Development"
+    },
+    {
+        "name": "Fleet",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/khang859/fleet/releases/download/v2.151.0/fleet-2.151.0.AppImage",
+        "icon": "fleet",
+        "category": "Development"
+    },
+    {
+        "name": "FlipperUI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/fuckmaz/FlipperUI/releases/download/v0.4.7/FlipperUI_0.4.7_amd64.AppImage",
+        "icon": "flipperui",
+        "category": "Tools"
+    },
+    {
+        "name": "Flippy_Qualitative_Testbench",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/flippy-fyp/flippy-qualitative-testbench/releases/download/v0.1.2/Flippy-Qualitative-Testbench-0.1.2.AppImage",
+        "icon": "flippy_qualitative_testbench",
+        "category": "Tools"
+    },
+    {
+        "name": "FloatLyrics",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/jasonnn404/FloatLyrics/releases/download/v0.5.2/FloatLyrics-0.5.2-linux-x86_64.AppImage",
+        "icon": "floatlyrics",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Floorp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/11orZee/Floorp-AppImage/releases/download/v12.21.5/Floorp-12.21.5.x64.AppImage",
+        "icon": "floorp",
+        "category": "Tools"
+    },
+    {
+        "name": "Flota",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Xperiamol/Flota/releases/download/v4.7.0/Flota-4.7.0.AppImage",
+        "icon": "flota",
+        "category": "Office"
+    },
+    {
+        "name": "FlowScale_AIOS",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/FlowScale-AI/flowscale-aios/releases/download/v0.0.1/FlowScale.AI.OS-0.1.0.AppImage",
+        "icon": "flowscale_aios",
+        "category": "Development"
+    },
+    {
+        "name": "Flowie",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/wesleyel/flowie/releases/download/v1.2.3/Flowie-1.2.3-linux-x86_64.AppImage",
+        "icon": "flowie",
+        "category": "Office"
+    },
+    {
+        "name": "Flucto",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/DeclanJeon/flucto/releases/download/v1.31.0/Flucto-1.31.0-x86_64.AppImage",
+        "icon": "flucto",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Fluent_Reader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yang991178/fluent-reader/releases/download/v1.3.2/Fluent.Reader.1.3.2.AppImage",
+        "icon": "fluent_reader",
+        "category": "Tools"
+    },
+    {
+        "name": "Flux",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/10k11/flux/releases/download/v1.1.1/Flux-1.1.1.AppImage",
+        "icon": "flux",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Fly.on.the_Wall",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/swarnavspujari/fly-on-the-wall/releases/download/v2.6.1/Fly.on.the.Wall_2.6.1_amd64-linux-x64.AppImage",
+        "icon": "fly.on.the_wall",
+        "category": "Tools"
+    },
+    {
+        "name": "FlyBudget",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dtymoszenko/FlyBudget/releases/download/v0.3.0/FlyBudget-Linux-x86_64.AppImage",
+        "icon": "flybudget",
+        "category": "Office"
+    },
+    {
+        "name": "FlyingCarpet",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/spieglt/FlyingCarpet/releases/download/v10.0.0/linux_FlyingCarpet_10.0.5_amd64.AppImage",
+        "icon": "flyingcarpet",
+        "category": "Tools"
+    },
+    {
+        "name": "FnordLauncher",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/FnordMC/FnordLauncher/releases/download/11.0.3/FnordLauncher-Linux-x86_64.AppImage",
+        "icon": "fnordlauncher",
+        "category": "Game"
+    },
+    {
+        "name": "FoamPilot",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/olaafrossi/FoamPilot/releases/download/v0.0.7/FoamPilot-0.0.7.AppImage",
+        "icon": "foampilot",
+        "category": "Tools"
+    },
+    {
+        "name": "Focalizzare",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/VitoVan/focalizzare/releases/download/1.1.5/Focalizzare.AppImage",
+        "icon": "focalizzare",
+        "category": "Tools"
+    },
+    {
+        "name": "Focra",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/focra-app/Focra/releases/download/v0.6.8/Focra-0.6.8.AppImage",
+        "icon": "focra",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "FocusPath",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/alihaydarsucu/FocusPath/releases/download/v0.4.0/FocusPath-0.4.0-x86_64.AppImage",
+        "icon": "focuspath",
+        "category": "Tools"
+    },
+    {
+        "name": "FolderSkin",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/prajwal-svm/folderskin/releases/download/v0.1.14/FolderSkin_0.1.14_amd64.AppImage",
+        "icon": "folderskin",
+        "category": "Graphics"
+    },
+    {
+        "name": "FontForge",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/fontforge/fontforge/releases/download/20251009/FontForge-2025-10-09-Linux-x86_64.AppImage",
+        "icon": "fontforge",
+        "category": "Graphics"
+    },
+    {
+        "name": "FontLet",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/akuru-io/fontlet-explorer/releases/download/v0.0.29-alpha/FontLet-0.0.29-alpha-x86_64.AppImage",
+        "icon": "fontlet",
+        "category": "Development"
     },
     {
         "name": "GnuCash",
@@ -581,6 +957,414 @@
         "desc": "AppImage Package",
         "url": "https://download.cdn.viber.com/desktop/Linux/viber.AppImage",
         "icon": "viber",
+        "category": "Network"
+    },
+    {
+        "name": "Vocal_Teleprompter",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/FaureGalliard/vocal-teleprompter/releases/download/v1.9.0/vocal-teleprompter_1.9.0_amd64.AppImage",
+        "icon": "vocal_teleprompter",
+        "category": "Tools"
+    },
+    {
+        "name": "VoiceCut",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vectozavr/voicecut/releases/download/v0.4.3/VoiceCut-0.4.3-x86_64.AppImage",
+        "icon": "voicecut",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "VoiceStudio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-linux-x64.AppImage",
+        "icon": "voicestudio",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Voice_Key",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BuildWithAIs/voicekey/releases/download/v0.4.1/Voice.Key-Linux-0.4.1-x86_64.AppImage",
+        "icon": "voice_key",
+        "category": "Tools"
+    },
+    {
+        "name": "Void_Writer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/deminimis/voidwriter/releases/download/v0.1.0/Void-Writer-0.1.0-linux-x64.AppImage",
+        "icon": "void_writer",
+        "category": "Tools"
+    },
+    {
+        "name": "Voidstrap",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/KloBraticc/Voidstrap/releases/download/v1.1.3.7/Voidstrap_1.1.3.7_x86_64.AppImage",
+        "icon": "voidstrap",
+        "category": "Game"
+    },
+    {
+        "name": "Volum",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/sabatesduran/volum/releases/download/v0.4.1/Volum_linux_x86_64.AppImage",
+        "icon": "volum",
+        "category": "Office"
+    },
+    {
+        "name": "Volyx_Lens",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dk3yyyy/volyx-lens/releases/download/v0.9.0/volyx-lens-0.9.0-linux-x86_64.AppImage",
+        "icon": "volyx_lens",
+        "category": "Tools"
+    },
+    {
+        "name": "Vorn",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vorn-run/vorn/releases/download/v0.7.5/Vorn-0.7.5.AppImage",
+        "icon": "vorn",
+        "category": "Development"
+    },
+    {
+        "name": "Vorynth",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/omidnw/vorynth/releases/download/v1.8.6/Vorynth_1.8.6_amd64.AppImage",
+        "icon": "vorynth",
+        "category": "Tools"
+    },
+    {
+        "name": "Voxarium",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AhmadMansy/voxarium/releases/download/v0.1.0/Voxarium-0.1.0.AppImage",
+        "icon": "voxarium",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "VoxelXClient",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/foxstudio-201/VoxelXClient/releases/download/v1.5.14/VoxelXLauncher-1.5.14.AppImage",
+        "icon": "voxelxclient",
+        "category": "Game"
+    },
+    {
+        "name": "Vusic",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dawg/dawg/releases/download/v0.2.3/DAWG-0.2.3.AppImage",
+        "icon": "vusic",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Vyact",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vyact/vyact/releases/download/v1.7.9/Vyact-1.7.9.AppImage",
+        "icon": "vyact",
+        "category": "Tools"
+    },
+    {
+        "name": "WAllie",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ilamparithi-in/WAllie/releases/download/v1.4.0/WAllie-1.4.0.AppImage",
+        "icon": "wallie",
+        "category": "Network"
+    },
+    {
+        "name": "WE_Manager",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/WallpaperEngineLover/we_manager/releases/download/v0.9.13/WE-Manager-0.9.13.AppImage",
+        "icon": "we_manager",
+        "category": "Tools"
+    },
+    {
+        "name": "WFHelper",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/WFHelper/WFHelper/releases/download/v2.1.1/WFHelper-2.1.1.AppImage",
+        "icon": "wfhelper",
+        "category": "Tools"
+    },
+    {
+        "name": "WFInfo",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/wuuthradd/WFInfo-Linux/releases/download/v9.8.2.4/WFInfo.AppImage",
+        "icon": "wfinfo",
+        "category": "Tools"
+    },
+    {
+        "name": "WMap",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/zipferlacke/wmap/releases/download/v3.1.1/wmap-x86_64.AppImage",
+        "icon": "wmap",
+        "category": "Tools"
+    },
+    {
+        "name": "WP_Sites_HQ",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/joychetry/wp-sites-hq/releases/download/v0.6.0/WP.Sites.HQ_0.6.0_amd64.AppImage",
+        "icon": "wp_sites_hq",
+        "category": "Tools"
+    },
+    {
+        "name": "WRC_Rally_Evolved",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/PipeKnight/wrc-rally-evolved/releases/download/v0.2.8/WrcRecomp-v0.2.8-Linux-x64.AppImage",
+        "icon": "wrc_rally_evolved",
+        "category": "Game"
+    },
+    {
+        "name": "WSHawk",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/regaan/wshawk/releases/download/electron-go-v4.0.4/wshawk-electron-go-4.0.4-linux-x86_64.AppImage",
+        "icon": "wshawk",
+        "category": "Tools"
+    },
+    {
+        "name": "Wage_Slave_Motivator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Muimi272/wage_slave_motivator/releases/download/v1.1.2/Wage_Slave_Motivator-1.1.2-x86_64.AppImage",
+        "icon": "wage_slave_motivator",
+        "category": "Tools"
+    },
+    {
+        "name": "Wajha",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/M-Alkassem/Wajha/releases/download/v0.1.1/Wajha_0.1.1_amd64.AppImage",
+        "icon": "wajha",
+        "category": "Development"
+    },
+    {
+        "name": "Wake",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/amiralibg/wake/releases/download/v0.7.0/Wake-0.7.0-linux-x86_64.AppImage",
+        "icon": "wake",
+        "category": "Network"
+    },
+    {
+        "name": "WallCycle",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/nightranger73/WallCycle/releases/download/v1.0.0/WallCycle-1.0.0-x86_64.AppImage",
+        "icon": "wallcycle",
+        "category": "Tools"
+    },
+    {
+        "name": "WalletTech",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bytechcoin/bytech-wallet-electron/releases/download/v0.3.6/WalletTech-v0.3.6-linux.AppImage",
+        "icon": "wallettech",
+        "category": "Office"
+    },
+    {
+        "name": "Wasteland_Recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yishirou-01/wasteland-recomp/releases/download/v1.1.1/WastelandRecomp-1.1.1-x86_64.AppImage",
+        "icon": "wasteland_recomp",
+        "category": "Game"
+    },
+    {
+        "name": "WatchFlower",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/emericg/WatchFlower/releases/download/v6.0/WatchFlower-6.0-linux64.AppImage",
+        "icon": "watchflower",
+        "category": "Tools"
+    },
+    {
+        "name": "WatchIt",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/WatchItDev/watchit-app/releases/download/v1.0.0-beta.0/watchit-1.0.0-beta.0.AppImage",
+        "icon": "watchit",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Watchdog",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tomcardoso/watchdog/releases/download/v1.2.3/Watchdog-1.2.3.AppImage",
+        "icon": "watchdog",
+        "category": "Office"
+    },
+    {
+        "name": "Water",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ghostypostie/Water/releases/download/v1.2.0/Water.AppImage",
+        "icon": "water",
+        "category": "Game"
+    },
+    {
+        "name": "WaveScope",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yurividal/WaveScope/releases/download/v2.1.3/WaveScope-2.1.3-x86_64.AppImage",
+        "icon": "wavescope",
+        "category": "Network"
+    },
+    {
+        "name": "WaveSpeed_Desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/WaveSpeedAI/wavespeed-desktop/releases/download/v2.1.109/WaveSpeed-Desktop-linux-x86_64.AppImage",
+        "icon": "wavespeed_desktop",
+        "category": "Development"
+    },
+    {
+        "name": "Waves",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/iamprivacy/Waves/releases/download/v0.2.13/waves_linux-x64.AppImage",
+        "icon": "waves",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Wavo",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vladkens/wavo-app/releases/download/v0.4.0/Wavo-v0.4.0-linux-x86_64.AppImage",
+        "icon": "wavo",
+        "category": "Tools"
+    },
+    {
+        "name": "Waypaper-Engine",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/0bCdian/Waypaper-Engine/releases/download/v3.3.0/waypaper-engine.AppImage",
+        "icon": "waypaper-engine",
+        "category": "Tools"
+    },
+    {
+        "name": "Waypoint",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LocalExile/Waypoint/releases/download/v0.25.0/Waypoint-x86_64.AppImage",
+        "icon": "waypoint",
+        "category": "Game"
+    },
+    {
+        "name": "Wazzup",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/balthier82/wazzup/releases/download/v0.1.2/Wazzup-0.1.2-x86_64.AppImage",
+        "icon": "wazzup",
+        "category": "Network"
+    },
+    {
+        "name": "WeChat_Claude_Code",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AceDataCloud/WeChatClaudeCode/releases/download/v2026.4.12-15/WeChat.Claude.Code-2026.4.12-15.AppImage",
+        "icon": "wechat_claude_code",
+        "category": "Development"
+    },
+    {
+        "name": "WeRead_Desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NeilYXIN/WeRead_Desktop/releases/download/v1.1.3/WeRead-1.1.3-x86_64.AppImage",
+        "icon": "weread_desktop",
+        "category": "Tools"
+    },
+    {
+        "name": "Weave_Fleet",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/pgermishuys/weave-fleet/releases/download/v0.77.2/Fleet-0.77.2-linux-x86_64.AppImage",
+        "icon": "weave_fleet",
+        "category": "Development"
+    },
+    {
+        "name": "Weavit_UI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/XenoraAI/weavit-ui/releases/download/v1.2.0/Weavit-UI-1.2.0-x86_64.AppImage",
+        "icon": "weavit_ui",
+        "category": "Development"
+    },
+    {
+        "name": "WebDesktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Webdeskme/wdOS/releases/download/v1.1.2/WebDesktop-1.1.2.AppImage",
+        "icon": "webdesktop",
+        "category": "Tools"
+    },
+    {
+        "name": "WebObsidian",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/xnohat/webobsidian/releases/download/v0.1.0/WebObsidian-0.1.0-linux-x86_64.AppImage",
+        "icon": "webobsidian",
+        "category": "Tools"
+    },
+    {
+        "name": "WebWallGL",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/oneincase/webwallgl/releases/download/3.3.0/WebWallGL-3.3.0-linux-x86_64.AppImage",
+        "icon": "webwallgl",
+        "category": "Graphics"
+    },
+    {
+        "name": "Webamp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/durasj/webamp-desktop/releases/download/v0.3.0/webamp-desktop-0.3.0-x86_64.AppImage",
+        "icon": "webamp",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "WeekToDo",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/manuelernestog/weektodo/releases/download/v2.2.0/WeekToDo-2.2.0.AppImage",
+        "icon": "weektodo",
+        "category": "Tools"
+    },
+    {
+        "name": "Wevir",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/marvinli001/wevir/releases/download/v0.0.1/Wevir-0.0.1-linux-x64.AppImage",
+        "icon": "wevir",
+        "category": "Development"
+    },
+    {
+        "name": "Wexond",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/wexond/browser-base/releases/download/v5.2.0/Wexond-5.2.0.AppImage",
+        "icon": "wexond",
+        "category": "Network"
+    },
+    {
+        "name": "Whalebird",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/h3poteto/whalebird-desktop/releases/download/v6.3.1/Whalebird-6.3.1-linux-x86_64.AppImage",
+        "icon": "whalebird",
         "category": "Network"
     },
     {
