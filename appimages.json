@@ -115,9 +115,17 @@
         "name": "ABCarus",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/topchyan/abcarus/releases/download/v1.15.2/ABCarus-x86_64.AppImage",
+        "url": "https://github.com/topchyan/abcarus/releases/download/v1.16.0/ABCarus-x86_64.AppImage",
         "icon": "abcarus",
         "category": "AudioVideo"
+    },
+    {
+        "name": "AC1Recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.18/AC1Recomp-0.2.18-x86_64.AppImage",
+        "icon": "ac1recomp",
+        "category": "Game"
     },
     {
         "name": "AC27LevelEditor",
@@ -139,7 +147,7 @@
         "name": "ACE_Music_V1_Flash",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Linux-x86_64.AppImage",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.4/ACE-Music-Linux-x86_64.AppImage",
         "icon": "ace_music_v1_flash",
         "category": "Tools"
     },
@@ -155,7 +163,7 @@
         "name": "ADE",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.149/DAEX-1.2.149-linux-x64.AppImage",
+        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.150/DAEX-1.2.150-linux-x64.AppImage",
         "icon": "ade",
         "category": "Development"
     },
@@ -211,7 +219,7 @@
         "name": "AIChat-UI",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/JHCWColin/AIChat-UI/releases/download/V11.5.2/AIUI-11.5.2.AppImage",
+        "url": "https://github.com/JHCWColin/AIChat-UI/releases/download/V11.5.3/AIUI-11.5.3.AppImage",
         "icon": "aichat-ui",
         "category": "Tools"
     },
@@ -235,7 +243,7 @@
         "name": "AI_Agent_Session_Center",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.119/ai-agent-session-center-2.10.119-x86_64.AppImage",
+        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.123/ai-agent-session-center-2.10.123-x86_64.AppImage",
         "icon": "ai_agent_session_center",
         "category": "Development"
     },
@@ -291,7 +299,7 @@
         "name": "AI_Usage_Tracker",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/efekoca/ai-usage-tracker/releases/download/v1.12.1/AI-Usage-Tracker_1.12.1_x86_64.AppImage",
+        "url": "https://github.com/efekoca/ai-usage-tracker/releases/download/v2.0.0/AI-Usage-Tracker_2.0.0_x86_64.AppImage",
         "icon": "ai_usage_tracker",
         "category": "Tools"
     },
@@ -374,6 +382,30 @@
         "url": "https://github.com/aphototool/A-Photo-Tool-Libre/releases/download/v1.0.7-1/aphototoollibre_1.0.7-1_x86_64.AppImage",
         "icon": "aphototoollibre",
         "category": "Graphics"
+    },
+    {
+        "name": "AQW_Lodestar",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/andreassolli/aqw-lodestar/releases/download/v1.4.0/AQW-Lodestar-1.4.0-x86_64.AppImage",
+        "icon": "aqw_lodestar",
+        "category": "Game"
+    },
+    {
+        "name": "ARAnyM",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aranym/aranym/releases/download/ARANYM_2_1_0/ARAnyM-JIT-x86_64-2.1.0.AppImage",
+        "icon": "aranym",
+        "category": "Tools"
+    },
+    {
+        "name": "ARC",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/douglasjunior/agent-remote-control/releases/download/0.25.0/ARC-x86_64.AppImage",
+        "icon": "arc",
+        "category": "Development"
     },
     {
         "name": "Archive_Manager_7z",
@@ -550,6 +582,14 @@
         "url": "https://www.connectina.co.uk/picondo/downloads/Picondo-latest-x86_64.AppImage",
         "icon": "picondo",
         "category": "Tools"
+    },
+    {
+        "name": "ProgViewer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://progviewer.com/download/ProgViewer-x86_64.AppImage",
+        "icon": "progviewer",
+        "category": "Development"
     },
     {
         "name": "SOLIDSO",
@@ -822,5 +862,13 @@
         "url": "VinnyVynce/wxMEdit.AppImage",
         "icon": "wxmedit",
         "category": "Tools"
+    },
+    {
+        "name": "x21Lab",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://x21lab.com/downloads/x21Lab-linux.AppImage",
+        "icon": "x21lab",
+        "category": "Development"
     }
 ]
