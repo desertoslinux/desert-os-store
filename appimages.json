@@ -1,11 +1,403 @@
 [
     {
+        "name": "007-NightFire-Remastered",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/papand7/007-NightFire-Remastered/releases/download/v1.6.6/007Remastered-x86_64.AppImage",
+        "icon": "007-nightfire-remastered",
+        "category": "Game"
+    },
+    {
+        "name": "121GW_Open_Firmware",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/zombu4/121GW-Open-Firmware/releases/download/v1.5.2/121GW-Companion-1.3.13-linux-x86_64.AppImage",
+        "icon": "121gw_open_firmware",
+        "category": "Tools"
+    },
+    {
+        "name": "13SentinelsAegisRimPC",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/saulob/13-sentinels-aegis-rim-pc/releases/download/v0.1.0/13SentinelsAegisRimPC-v0.1.0-x86_64.AppImage",
+        "icon": "13sentinelsaegisrimpc",
+        "category": "Game"
+    },
+    {
+        "name": "2048_Plus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/saitamasahil/2048plus/releases/download/v9.0.3/2048plus-x86_64.AppImage",
+        "icon": "2048_plus",
+        "category": "Game"
+    },
+    {
         "name": "2Fin",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
         "url": "https://updates.ai2fin.com/desktop/2Fin-x86_64.AppImage",
         "icon": "2fin",
         "category": "Office"
+    },
+    {
+        "name": "3DNewWorld",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/gminustwo/3dnew-world/releases/download/v1.4.0/3DNewWorld-v1.4.0-linux-x86_64.AppImage",
+        "icon": "3dnewworld",
+        "category": "Game"
+    },
+    {
+        "name": "3Engine",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/RicardoEPRodrigues/3Engine/releases/download/v1.0.3-AppImage/3Engine.AppImage",
+        "icon": "3engine",
+        "category": "Game"
+    },
+    {
+        "name": "3dco-plus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Khyretos/3dco-plus/releases/download/v1.5.0/3dco%2B.AppImage",
+        "icon": "3dco-plus",
+        "category": "Tools"
+    },
+    {
+        "name": "3s-PokeMMO-Tool",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/muphy09/3s-PokeMMO-Tool/releases/download/v3.3.8/3s-PokeMMO-Tool-3.3.8-linux-x86_64.AppImage",
+        "icon": "3s-pokemmo-tool",
+        "category": "Tools"
+    },
+    {
+        "name": "4KWALL",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/rishabh3354/4KWALL/releases/download/v2026.12.2/4kWall-2026.12.2-x86_64.AppImage",
+        "icon": "4kwall",
+        "category": "Graphics"
+    },
+    {
+        "name": "5DO",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/purelogiccode/5DO/releases/download/v1.28.2/5do-1.28.2-linux-x86_64.AppImage",
+        "icon": "5do",
+        "category": "Game"
+    },
+    {
+        "name": "6502-EMULATOR",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AC6502/AC6502-EMULATOR/releases/download/v3.8.1/ac6502-emulator-3.8.1-linux-x86_64.AppImage",
+        "icon": "6502-emulator",
+        "category": "Development"
+    },
+    {
+        "name": "86Box",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/86Box/86Box/releases/download/v6.0/86Box-Linux-x86_64-b9001.AppImage",
+        "icon": "86box",
+        "category": "Tools"
+    },
+    {
+        "name": "8B",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LucasPicoli/8B/releases/download/v0.5.0/8B-0.5.0-x86_64.AppImage",
+        "icon": "8b",
+        "category": "Tools"
+    },
+    {
+        "name": "ABCarus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/topchyan/abcarus/releases/download/v1.16.0/ABCarus-x86_64.AppImage",
+        "icon": "abcarus",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AC1Recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.18/AC1Recomp-0.2.18-x86_64.AppImage",
+        "icon": "ac1recomp",
+        "category": "Game"
+    },
+    {
+        "name": "AC27LevelEditor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ericpzh/AC27LevelEditor/releases/download/v1.6.3/AC27Editor.AppImage",
+        "icon": "ac27leveleditor",
+        "category": "Tools"
+    },
+    {
+        "name": "ACE-Step_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/timoncool/ACE-Step-Studio/releases/download/v4.0.2/ACE-Step-Studio-4.0.2-linux-x86_64.AppImage",
+        "icon": "ace-step_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "ACE_Music_V1_Flash",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.4.0/ACE-Music-Linux-x86_64.AppImage",
+        "icon": "ace_music_v1_flash",
+        "category": "Tools"
+    },
+    {
+        "name": "ACP_Inspector",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/newioapp/acp-inspector/releases/download/v1.1.3/acp-inspector-1.1.3-linux-x86_64.AppImage",
+        "icon": "acp_inspector",
+        "category": "Development"
+    },
+    {
+        "name": "ADE",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.152/DAEX-1.2.152-linux-x64.AppImage",
+        "icon": "ade",
+        "category": "Development"
+    },
+    {
+        "name": "ADOSMissionControl",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/altnautica/ADOSMissionControlGCS/releases/download/v0.70.0/AltnauticaCommand-0.70.0-x86_64.AppImage",
+        "icon": "adosmissioncontrol",
+        "category": "Tools"
+    },
+    {
+        "name": "ADOSMissionControlGCS",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/altnautica/ADOSMissionControlGCS/releases/download/v0.70.0/AltnauticaCommand-0.70.0-x86_64.AppImage",
+        "icon": "adosmissioncontrolgcs",
+        "category": "Tools"
+    },
+    {
+        "name": "ADT_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/unicef/adt-studio/releases/download/v0.12.0/adt-studio-0.12.0.AppImage",
+        "icon": "adt_studio",
+        "category": "Development"
+    },
+    {
+        "name": "AFSplug",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/zhangxianhe666/AFSplug/releases/download/v1.8.2/afs-1.8.2-x86_64.AppImage",
+        "icon": "afsplug",
+        "category": "Tools"
+    },
+    {
+        "name": "AGENTCode-IDE",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kantorarthur/AGENTCode-IDE/releases/download/v0.2.0/AGENTCode_0.2.0_amd64.AppImage",
+        "icon": "agentcode-ide",
+        "category": "Development"
+    },
+    {
+        "name": "AGNT",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/agnt-gg/agnt/releases/download/v0.7.0/AGNT-0.7.0-linux-x86_64.AppImage",
+        "icon": "agnt",
+        "category": "Tools"
+    },
+    {
+        "name": "AIChat-UI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/JHCWColin/AIChat-UI/releases/download/V11.5.5/AIUI-11.5.5.AppImage",
+        "icon": "aichat-ui",
+        "category": "Tools"
+    },
+    {
+        "name": "AITracker",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/estelwalks/aitracker/releases/download/v1.0.8/AITracker-Linux-x64.AppImage",
+        "icon": "aitracker",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Access_Auditor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dirmedmr-alt/ai-access-auditor/releases/download/v1.0.22/AI-Access-Auditor-1.0.22-x86_64.AppImage",
+        "icon": "ai_access_auditor",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Agent_Session_Center",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.129/ai-agent-session-center-2.10.129-x86_64.AppImage",
+        "icon": "ai_agent_session_center",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Canvas",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/chadnickbok/ai-canvas/releases/download/v2026.617.8/AI-Canvas-2026.617.8-x86_64.AppImage",
+        "icon": "ai_canvas",
+        "category": "Graphics"
+    },
+    {
+        "name": "AI_Command_Center",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Hredo/ai-command-center/releases/download/v0.9.2/AI-Command-Center-0.9.2-linux-x86_64.AppImage",
+        "icon": "ai_command_center",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Gist",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yarin-zhang/AI-Gist/releases/download/v3.1.5/AI-Gist-3.1.5-linux.AppImage",
+        "icon": "ai_gist",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Music_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.178/AIMusicStudio-1.0.178.AppImage",
+        "icon": "ai_music_studio",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AI_Shell_Desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Alexliwenhao/ai-shell-desktop/releases/download/v2.0.10-aishell.4/AI-Shell-Desktop-2.0.10-x86_64.AppImage",
+        "icon": "ai_shell_desktop",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Toolbox",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/coulsontl/ai-toolbox/releases/download/v1.2.7/AI.Toolbox_1.2.7_amd64.AppImage",
+        "icon": "ai_toolbox",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Usage_Tracker",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/efekoca/ai-usage-tracker/releases/download/v2.0.0/AI-Usage-Tracker_2.0.0_x86_64.AppImage",
+        "icon": "ai_usage_tracker",
+        "category": "Tools"
+    },
+    {
+        "name": "AK820",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/hcristosm/ak820-linux/releases/download/v0.3.3/ak820-0.3.3-x86_64.AppImage",
+        "icon": "ak820",
+        "category": "Tools"
+    },
+    {
+        "name": "AKASHA",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AKASHAorg/Community/releases/download/0.7.2/AKASHA-0.7.2-x86_64.AppImage",
+        "icon": "akasha",
+        "category": "Network"
+    },
+    {
+        "name": "ALEAPP",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.1/ALEAPP-2026.5.1-linux-x64.AppImage",
+        "icon": "aleapp",
+        "category": "Tools"
+    },
+    {
+        "name": "AMVerge",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AMVerge-team/AMVerge/releases/download/v2.0.5/AMVerge_2.0.5_amd64.AppImage",
+        "icon": "amverge",
+        "category": "Tools"
+    },
+    {
+        "name": "ANT_Downloader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/anatasluo/ant/releases/download/1.3.6/ant-downloader-1.3.6-Linux-64.AppImage",
+        "icon": "ant_downloader",
+        "category": "Tools"
+    },
+    {
+        "name": "APIWeave",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Kaysharp42/apiweave/releases/download/v1.6.2/APIWeave-1.6.2-linux-x86_64.AppImage",
+        "icon": "apiweave",
+        "category": "Development"
+    },
+    {
+        "name": "APK_Editor_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kefir500/apk-editor-studio/releases/download/v1.7.2/apk-editor-studio_linux_1.7.2.AppImage",
+        "icon": "apk_editor_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "APK_Info_Plus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/huanfeng/ApkInfoPlus/releases/download/v0.6.0/ApkInfoPlus-0.6.0-linux-x86_64.AppImage",
+        "icon": "apk_info_plus",
+        "category": "Development"
+    },
+    {
+        "name": "APS-Generator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/trk20/APS_Generator/releases/download/v2.5.1/APS-Generator.AppImage",
+        "icon": "aps-generator",
+        "category": "Tools"
+    },
+    {
+        "name": "APhotoToolLibre",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aphototool/A-Photo-Tool-Libre/releases/download/v1.0.7-1/aphototoollibre_1.0.7-1_x86_64.AppImage",
+        "icon": "aphototoollibre",
+        "category": "Graphics"
+    },
+    {
+        "name": "AQW_Lodestar",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/andreassolli/aqw-lodestar/releases/download/v1.4.0/AQW-Lodestar-1.4.0-x86_64.AppImage",
+        "icon": "aqw_lodestar",
+        "category": "Game"
+    },
+    {
+        "name": "ARAnyM",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aranym/aranym/releases/download/ARANYM_2_1_0/ARAnyM-JIT-x86_64-2.1.0.AppImage",
+        "icon": "aranym",
+        "category": "Tools"
     },
     {
         "name": "Archive_Manager_7z",
@@ -216,6 +608,326 @@
         "category": "Game"
     },
     {
+        "name": "SaveVault",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/jimvekemans/SaveInn/releases/download/v1.0.1/SaveVault-1.0.1-x86_64.AppImage",
+        "icon": "savevault",
+        "category": "Tools"
+    },
+    {
+        "name": "SavvyCAN",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/collin80/SavvyCAN/releases/download/V243_2/SavvyCAN-2251077-x86_64.AppImage",
+        "icon": "savvycan",
+        "category": "Development"
+    },
+    {
+        "name": "Sayso",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/watzon/sayso/releases/download/v0.19.0/sayso-0.19.0-x86_64.AppImage",
+        "icon": "sayso",
+        "category": "Tools"
+    },
+    {
+        "name": "Scanthesis",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Khip01/Scanthesis/releases/download/v2.0.1/scanthesis_2.0.1-x86_64.AppImage",
+        "icon": "scanthesis",
+        "category": "Tools"
+    },
+    {
+        "name": "Scarborough",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Zexyen/scarborough/releases/download/v0.16.0/Scarborough-v0.16.0-x86_64.AppImage",
+        "icon": "scarborough",
+        "category": "Game"
+    },
+    {
+        "name": "Scatter",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/GetScatter/ScatterDesktop/releases/download/12.1.1/linux-scatter-12.1.1-x86_64.AppImage",
+        "icon": "scatter",
+        "category": "Network"
+    },
+    {
+        "name": "SceneForge",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/EzioDEVio/SceneForge/releases/download/v0.9.4-beta.9/SceneForge-Studio-0.9.4-beta.9-Linux-x86_64.AppImage",
+        "icon": "sceneforge",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Schematico",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/vitals5/schematico/releases/download/v1.2.120/Schematico-1.2.120-linux-x64.AppImage",
+        "icon": "schematico",
+        "category": "Graphics"
+    },
+    {
+        "name": "SchildiChat",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/SchildiChat/schildichat-desktop/releases/download/v1.11.36-sc.3/SchildiChat-1.11.36-sc.3.AppImage",
+        "icon": "schildichat",
+        "category": "Network"
+    },
+    {
+        "name": "Schreibzeug",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Speicherstadt/schreibzeug/releases/download/v0.1.39/Schreibzeug_0.1.39_amd64.AppImage",
+        "icon": "schreibzeug",
+        "category": "Office"
+    },
+    {
+        "name": "Scilab",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/davidcl/Scilab.AppDir/releases/download/2027.0.0-1/Scilab-x86_64.AppImage",
+        "icon": "scilab",
+        "category": "Tools"
+    },
+    {
+        "name": "Scope_Launcher",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/lonestill/scope-launcher/releases/download/v2.0.14/Scope-Launcher-2.0.14-x86_64.AppImage",
+        "icon": "scope_launcher",
+        "category": "Game"
+    },
+    {
+        "name": "ScrapeLens",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/cesarhmatias/ScrapeLens/releases/download/v0.1.3/ScrapeLens_0.1.3_amd64.AppImage",
+        "icon": "scrapelens",
+        "category": "Development"
+    },
+    {
+        "name": "Scraper",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/cedoor/scraper/releases/download/v0.2.3/Scraper-0.2.3.AppImage",
+        "icon": "scraper",
+        "category": "Tools"
+    },
+    {
+        "name": "Scrcpy.GUI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.5.0/Scrcpy.GUI-2.5.0-linux-x86_64.AppImage",
+        "icon": "scrcpy.gui",
+        "category": "Tools"
+    },
+    {
+        "name": "ScreenArc",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tamnguyenvan/screenarc/releases/download/v1.4.2/ScreenArc-1.4.2-linux-x64.AppImage",
+        "icon": "screenarc",
+        "category": "Tools"
+    },
+    {
+        "name": "ScreenCloud",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/olav-st/screencloud/releases/download/v1.6.2/ScreenCloud-v1.6.2-x86_64.AppImage",
+        "icon": "screencloud",
+        "category": "Network"
+    },
+    {
+        "name": "ScreenCraft",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/toolcraft-labs/screencraft/releases/download/v0.5.0/ScreenCraft-0.5.0.AppImage",
+        "icon": "screencraft",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Screen_Lens",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/sc-software-tools/sc-utility-suite-dist/releases/download/suite-v1.2.12/ArchiveUnpacker-1.2.12-x86_64.AppImage",
+        "icon": "screen_lens",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Scribl",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/shadowmkj/scribl/releases/download/v0.1.2/scribl_0.1.2_amd64.AppImage",
+        "icon": "scribl",
+        "category": "Graphics"
+    },
+    {
+        "name": "Scrum-Retroboard",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/stefanDeveloper/scrum-retroboard/releases/download/v0.2.1/scrum-retroboard-0.2.1-x86_64.AppImage",
+        "icon": "scrum-retroboard",
+        "category": "Development"
+    },
+    {
+        "name": "Seafari",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/InledGroup/seafari/releases/download/v6.2.2/Seafari-x86_64.AppImage",
+        "icon": "seafari",
+        "category": "Network"
+    },
+    {
+        "name": "SealedLore",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/DigitalArchon/SealedLore/releases/download/v3.6.0rc2/SealedLore-3.6.0rc2-x86_64.AppImage",
+        "icon": "sealedlore",
+        "category": "Office"
+    },
+    {
+        "name": "SecureVault",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NovanJex/SecureVault/releases/download/v1.9.0/SecureVault-1.9.0-x86_64.AppImage",
+        "icon": "securevault",
+        "category": "Tools"
+    },
+    {
+        "name": "Seeksy",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/andreasjhagen/Seeksy/releases/download/v1.3.3/seeksy-1.3.3.AppImage",
+        "icon": "seeksy",
+        "category": "Tools"
+    },
+    {
+        "name": "Seira",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/seira-bot/seira/releases/download/v0.1.236/Seira-0.1.236-x86_64.AppImage",
+        "icon": "seira",
+        "category": "Tools"
+    },
+    {
+        "name": "Self-hosted_Git_Client",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/teckperry/self-hosted-git-client/releases/download/v1.2.2/Self-hosted.Git.Client-1.2.2.AppImage",
+        "icon": "self-hosted_git_client",
+        "category": "Development"
+    },
+    {
+        "name": "Selfbot",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/CuteAnimeGirl1337/selfbot/releases/download/v1.4.0/Selfbot.Dashboard-1.4.0.AppImage",
+        "icon": "selfbot",
+        "category": "Tools"
+    },
+    {
+        "name": "Senpwai_Nightly",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/SenZmaKi/Senpwai/releases/download/v3.1.0/Senpwai-3.1.0-x86_64.AppImage",
+        "icon": "senpwai_nightly",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Sentry_Drive",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Sentry-Six/Sentry-Drive/releases/download/v2026.47.1/Sentry-Drive-2026.47.1.AppImage",
+        "icon": "sentry_drive",
+        "category": "Tools"
+    },
+    {
+        "name": "Sepio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/xxxpixel-x/sepio/releases/download/v0.4.1/Sepio-0.4.1-x86_64.AppImage",
+        "icon": "sepio",
+        "category": "Development"
+    },
+    {
+        "name": "SerialArm-Core",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Kaede-Rei/SerialArm-Core/releases/download/v0.6.3/SerialArm-Core-linux-x86_64.AppImage",
+        "icon": "serialarm-core",
+        "category": "Tools"
+    },
+    {
+        "name": "Serial_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Serial-Studio/Serial-Studio/releases/download/v4.2.4/Serial-Studio-Pro-4.2.4-Linux-x64.AppImage",
+        "icon": "serial_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "Serika_Code",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/serika-dev/serika-code/releases/download/v0.2.5/serika-code-0.2.5-x86_64.AppImage",
+        "icon": "serika_code",
+        "category": "Development"
+    },
+    {
+        "name": "SeriousSamClassic-VK",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tx00100xt/SeriousSamClassic-VK/releases/download/1.10.7/SeriousSamTFE-Vk-1.10.7-glibc-2.23-x86_64.AppImage",
+        "icon": "serioussamclassic-vk",
+        "category": "Game"
+    },
+    {
+        "name": "Serpent",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dolag233/Serpent/releases/download/v0.4.1/Serpent-linux-x86-64-0.4.1.AppImage",
+        "icon": "serpent",
+        "category": "Graphics"
+    },
+    {
+        "name": "ServerPackCreator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Griefed/ServerPackCreator/releases/download/9.5.1/ServerPackCreator-9.5.1-x86_64_experimental.AppImage",
+        "icon": "serverpackcreator",
+        "category": "Tools"
+    },
+    {
+        "name": "Servez",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/greggman/servez/releases/download/v1.13.0/Servez-1.13.0.AppImage",
+        "icon": "servez",
+        "category": "Development"
+    },
+    {
+        "name": "Seshboard",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/estruyf/seshboard/releases/download/v1.6.0/Seshboard-1.6.0-x86_64.AppImage",
+        "icon": "seshboard",
+        "category": "Development"
+    },
+    {
+        "name": "Session",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/oxen-io/session-desktop/releases/download/v1.14.3/session-desktop-linux-x86_64-1.14.3.AppImage",
+        "icon": "session",
+        "category": "Network"
+    },
+    {
         "name": "Sheafwriter",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
@@ -230,6 +942,406 @@
         "url": "ecmu/smartgit.AppImage",
         "icon": "smartgit",
         "category": "Development"
+    },
+    {
+        "name": "TenchuSARecomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Heromachine/Tenchu-SA-Recomp/releases/download/v0.1.0/TenchuSARecomp-v0.1.0-x86_64.AppImage",
+        "icon": "tenchusarecomp",
+        "category": "Game"
+    },
+    {
+        "name": "TennoScope",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Deftera186/tennoscope/releases/download/v0.15.1/TennoScope_0.15.1_amd64.AppImage",
+        "icon": "tennoscope",
+        "category": "Tools"
+    },
+    {
+        "name": "TennoWorth",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tennoworth/tennoworth/releases/download/desktop-v0.10.117/TennoWorth-x86_64.AppImage",
+        "icon": "tennoworth",
+        "category": "Game"
+    },
+    {
+        "name": "Tensela",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tensela/tensela/releases/download/v1.1.5/Tensela-1.1.5-x86_64.AppImage",
+        "icon": "tensela",
+        "category": "Graphics"
+    },
+    {
+        "name": "Tera_Recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tukidev-lgtm/Tera-recomp/releases/download/v0.5.1/Tera-Setup-x86_64.AppImage",
+        "icon": "tera_recomp",
+        "category": "Game"
+    },
+    {
+        "name": "TermLoop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/feritzcan2/termloop/releases/download/v2.0.21/termloop-desktop-linux-x86_64-2.0.21.AppImage",
+        "icon": "termloop",
+        "category": "Development"
+    },
+    {
+        "name": "TermPilot",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/xy200303/termpilot/releases/download/v0.11.1/TermPilot-0.11.1.AppImage",
+        "icon": "termpilot",
+        "category": "Development"
+    },
+    {
+        "name": "TermTube",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/javierlongoriaroche/termtube/releases/download/v0.2.6/termtube-x86_64.AppImage",
+        "icon": "termtube",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Termalime",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/daveymason/Termalime/releases/download/v0.7.0/Termalime_0.7.0_amd64.AppImage",
+        "icon": "termalime",
+        "category": "Development"
+    },
+    {
+        "name": "Termalin",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/termalinapp/termalin/releases/download/v0.1.57/Termalin-0.1.57-x86_64.AppImage",
+        "icon": "termalin",
+        "category": "Network"
+    },
+    {
+        "name": "Termalith",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mehaskari/Termalith/releases/download/v0.8.2/Termalith_0.8.2_amd64.AppImage",
+        "icon": "termalith",
+        "category": "Tools"
+    },
+    {
+        "name": "Termic",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/simion/termic/releases/download/v2.6.11/Termic_2.6.11_amd64.AppImage",
+        "icon": "termic",
+        "category": "Tools"
+    },
+    {
+        "name": "Termigator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Ernold11/Termigator/releases/download/v0.12.0/Termigator-0.12.0-x86_64.AppImage",
+        "icon": "termigator",
+        "category": "Network"
+    },
+    {
+        "name": "Terminay",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/markwylde/terminay/releases/download/v6.17.1/Terminay-Linux-6.17.1.AppImage",
+        "icon": "terminay",
+        "category": "Tools"
+    },
+    {
+        "name": "Termindo",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bionyxxx/termindo/releases/download/v0.1.10/Termindo_0.1.10_amd64.AppImage",
+        "icon": "termindo",
+        "category": "Development"
+    },
+    {
+        "name": "Termlnk",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/termlnk/termlnk/releases/download/v0.6.0/Termlnk-0.6.0-linux-x86_64.AppImage",
+        "icon": "termlnk",
+        "category": "Development"
+    },
+    {
+        "name": "Termos",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/adriyansyah-mf/TERMOS/releases/download/v0.5.1/termos-0.5.1-x86_64.AppImage",
+        "icon": "termos",
+        "category": "Tools"
+    },
+    {
+        "name": "Termoso",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/termoso/termoso/releases/download/v0.12.1/Termoso_0.12.1_amd64.AppImage",
+        "icon": "termoso",
+        "category": "Development"
+    },
+    {
+        "name": "Termurion",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/datbird/termurion/releases/download/v1.1.20/Termurion-1.1.20-x86_64.AppImage",
+        "icon": "termurion",
+        "category": "Tools"
+    },
+    {
+        "name": "Terrako",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Altumptic/Terrako/releases/download/v0.11.0/Paranoia-0.11.0-linux-x86_64.AppImage",
+        "icon": "terrako",
+        "category": "Development"
+    },
+    {
+        "name": "Terrascope",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/a-shygun/Terrascope/releases/download/v1.1.0/terrascope_1.1.0_linux_x86_64.AppImage",
+        "icon": "terrascope",
+        "category": "Tools"
+    },
+    {
+        "name": "TeslaCam_Viewer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/darkmariachi/teslacamviewer/releases/download/v2.1.0/TeslaCam-Viewer-2.1.0-x86_64.AppImage",
+        "icon": "teslacam_viewer",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Tesla_Coil_Calculator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/sndnvaps/tesla_calculator/releases/download/v1.7.0/Tesla_Coil_Calculator-05013e9-x86_64.AppImage",
+        "icon": "tesla_coil_calculator",
+        "category": "Tools"
+    },
+    {
+        "name": "Tesseract",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AlexanderP/tesseract-appimage/releases/download/v5.5.6/tesseract-5.5.6_lept-1.84-x86_64.AppImage",
+        "icon": "tesseract",
+        "category": "Office"
+    },
+    {
+        "name": "Tesserin-pro",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Samurai-goose/Tesserin-pro/releases/download/v1.2.0/Tesserin-1.2.0.AppImage",
+        "icon": "tesserin-pro",
+        "category": "Office"
+    },
+    {
+        "name": "Testaccino",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yaytaopik/testaccino/releases/download/v1.3.0/Testaccino-1.3.0.AppImage",
+        "icon": "testaccino",
+        "category": "Development"
+    },
+    {
+        "name": "Testnizer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/apinizer/testnizer/releases/download/v1.6.0/Testnizer-1.6.0-x86_64.AppImage",
+        "icon": "testnizer",
+        "category": "Development"
+    },
+    {
+        "name": "TetaNES",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/lukexor/tetanes/releases/download/tetanes-v1.0.0/TetaNES-1.0.0-x86_64.AppImage",
+        "icon": "tetanes",
+        "category": "Game"
+    },
+    {
+        "name": "TetherDesk",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/1PengYuyan1/TetherDesk/releases/download/v0.3.3/TetherDesk_0.3.3_amd64.AppImage",
+        "icon": "tetherdesk",
+        "category": "Tools"
+    },
+    {
+        "name": "TextToVoiceStudio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/TideSparrow/VoxFoundry/releases/download/v0.8.0/VoxFoundry_0.8.0_amd64.AppImage",
+        "icon": "texttovoicestudio",
+        "category": "Tools"
+    },
+    {
+        "name": "TheMAGI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Bloodshed-Rain/TheMAGI/releases/download/v1.19.0/MAGI-1.19.0.AppImage",
+        "icon": "themagi",
+        "category": "Tools"
+    },
+    {
+        "name": "The_Agent_Office",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/theagentoffice/the-agent-office/releases/download/v0.25.1/The-Agent-Office-linux-x64.AppImage",
+        "icon": "the_agent_office",
+        "category": "Development"
+    },
+    {
+        "name": "The_Fretboard_Game",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LeonN534/The-Fretboard-Game/releases/download/Beta/Fretboard.Game-1.0.0.AppImage",
+        "icon": "the_fretboard_game",
+        "category": "Tools"
+    },
+    {
+        "name": "The_Human_Box",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/1homsi/thehumanbox/releases/download/v0.11.6/The-Human-Box-0.11.6.AppImage",
+        "icon": "the_human_box",
+        "category": "Game"
+    },
+    {
+        "name": "The_Ivory_Tower",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/janpauldahlke/the-ivory-tower/releases/download/v0.3.0/IvoryTower-0.3.0-linux-x86_64.AppImage",
+        "icon": "the_ivory_tower",
+        "category": "Office"
+    },
+    {
+        "name": "The_Office",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/shahar061/the-office/releases/download/v0.1.1/The-Office-0.1.1-x86_64.AppImage",
+        "icon": "the_office",
+        "category": "Development"
+    },
+    {
+        "name": "ThermusQt",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yschutz/ThermusQt/releases/download/v1.02/ThermusQt-x86_64.AppImage",
+        "icon": "thermusqt",
+        "category": "Tools"
+    },
+    {
+        "name": "Thorium_Reader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/edrlab/thorium-reader/releases/download/v3.5.1/Thorium-3.5.1-x86_64.AppImage",
+        "icon": "thorium_reader",
+        "category": "Office"
+    },
+    {
+        "name": "ThreadLens",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/hanityx/threadlens/releases/download/v0.3.1/ThreadLens-0.3.1.AppImage",
+        "icon": "threadlens",
+        "category": "Tools"
+    },
+    {
+        "name": "Thunderbird",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Thunderbird-AppImage/releases/download/stable/Thunderbird-115.5_20231208140222.AppImage",
+        "icon": "thunderbird",
+        "category": "Network"
+    },
+    {
+        "name": "Thunderbird_Beta",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Thunderbird-AppImage/releases/download/stable/Thunderbird-115.5_20231208140222.AppImage",
+        "icon": "thunderbird_beta",
+        "category": "Network"
+    },
+    {
+        "name": "Thunderbird_Nightly",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Thunderbird-AppImage/releases/download/stable/Thunderbird-115.5_20231208140222.AppImage",
+        "icon": "thunderbird_nightly",
+        "category": "Network"
+    },
+    {
+        "name": "TiboTattle",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/adamallcock/tibotattle/releases/download/v0.1.34/TiboTattle-0.1.34-linux-x86_64.AppImage",
+        "icon": "tibotattle",
+        "category": "Tools"
+    },
+    {
+        "name": "Tiddlui",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/czgabi/tiddlui/releases/download/v1.6.2/Tiddlui_1.6.2_amd64.AppImage",
+        "icon": "tiddlui",
+        "category": "Tools"
+    },
+    {
+        "name": "Tideflow",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BDenizKoca/Tideflow-md-to-pdf/releases/download/v1.6.7/Tideflow_1.6.7_amd64.AppImage",
+        "icon": "tideflow",
+        "category": "Tools"
+    },
+    {
+        "name": "Tidewater",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/nlwstein/tidewater/releases/download/v0.12.1/tidewater-0.12.1-linux-x86_64.AppImage",
+        "icon": "tidewater",
+        "category": "Game"
+    },
+    {
+        "name": "Tiiny_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/thezolon/tiiny-studio/releases/download/v0.7.4/Tiiny-Studio_0.7.4_amd64.AppImage",
+        "icon": "tiiny_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "TikTools",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/RemakeLive/TikTools-app/releases/download/v4.7.0/TikTools-4.7.0-x86_64-installer.AppImage",
+        "icon": "tiktools",
+        "category": "Tools"
+    },
+    {
+        "name": "Tikkocampus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ilyasstrougouty/Tikkocampus/releases/download/v2.1.7/Tikkocampus-Setup-2.1.7-x86_64.AppImage",
+        "icon": "tikkocampus",
+        "category": "Tools"
+    },
+    {
+        "name": "TileSmith",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kingof9x/TileSmith/releases/download/v3.13/TileSmith-linux-x64.AppImage",
+        "icon": "tilesmith",
+        "category": "Graphics"
     },
     {
         "name": "Vibe_Typer",
