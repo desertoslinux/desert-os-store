@@ -27,7 +27,7 @@
         "name": "2048_Plus",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/saitamasahil/2048plus/releases/download/v9.0.3/2048plus-x86_64.AppImage",
+        "url": "https://github.com/saitamasahil/2048plus/releases/download/v10.0.0/2048plus-x86_64.AppImage",
         "icon": "2048_plus",
         "category": "Game"
     },
@@ -104,6 +104,486 @@
         "category": "Tools"
     },
     {
+        "name": "8B",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LucasPicoli/8B/releases/download/v0.5.0/8B-0.5.0-x86_64.AppImage",
+        "icon": "8b",
+        "category": "Tools"
+    },
+    {
+        "name": "ABCarus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/topchyan/abcarus/releases/download/v1.16.0/ABCarus-x86_64.AppImage",
+        "icon": "abcarus",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AC1Recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NeonLightning/AC1Recomp/releases/download/0.2.18/AC1Recomp-0.2.18-x86_64.AppImage",
+        "icon": "ac1recomp",
+        "category": "Game"
+    },
+    {
+        "name": "AC27LevelEditor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ericpzh/AC27LevelEditor/releases/download/v1.6.3/AC27Editor.AppImage",
+        "icon": "ac27leveleditor",
+        "category": "Tools"
+    },
+    {
+        "name": "ACE-Step_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/timoncool/ACE-Step-Studio/releases/download/v4.0.2/ACE-Step-Studio-4.0.2-linux-x86_64.AppImage",
+        "icon": "ace-step_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "ACE_Music_V1_Flash",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.4.1/ACE-Music-Linux-x86_64.AppImage",
+        "icon": "ace_music_v1_flash",
+        "category": "Tools"
+    },
+    {
+        "name": "ACP_Inspector",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/newioapp/acp-inspector/releases/download/v1.1.3/acp-inspector-1.1.3-linux-x86_64.AppImage",
+        "icon": "acp_inspector",
+        "category": "Development"
+    },
+    {
+        "name": "ADE",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/arul28/DAEX/releases/download/v1.2.153/DAEX-1.2.153-linux-x64.AppImage",
+        "icon": "ade",
+        "category": "Development"
+    },
+    {
+        "name": "ADOSMissionControl",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/altnautica/ADOSMissionControlGCS/releases/download/v0.70.0/AltnauticaCommand-0.70.0-x86_64.AppImage",
+        "icon": "adosmissioncontrol",
+        "category": "Tools"
+    },
+    {
+        "name": "ADOSMissionControlGCS",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/altnautica/ADOSMissionControlGCS/releases/download/v0.70.0/AltnauticaCommand-0.70.0-x86_64.AppImage",
+        "icon": "adosmissioncontrolgcs",
+        "category": "Tools"
+    },
+    {
+        "name": "ADT_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/unicef/adt-studio/releases/download/v0.12.0/adt-studio-0.12.0.AppImage",
+        "icon": "adt_studio",
+        "category": "Development"
+    },
+    {
+        "name": "AFSplug",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/zhangxianhe666/AFSplug/releases/download/v1.8.2/afs-1.8.2-x86_64.AppImage",
+        "icon": "afsplug",
+        "category": "Tools"
+    },
+    {
+        "name": "AGENTCode-IDE",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kantorarthur/AGENTCode-IDE/releases/download/v0.2.0/AGENTCode_0.2.0_amd64.AppImage",
+        "icon": "agentcode-ide",
+        "category": "Development"
+    },
+    {
+        "name": "AGNT",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/agnt-gg/agnt/releases/download/v0.7.0/AGNT-0.7.0-linux-x86_64.AppImage",
+        "icon": "agnt",
+        "category": "Tools"
+    },
+    {
+        "name": "AIChat-UI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/JHCWColin/AIChat-UI/releases/download/V11.5.5/AIUI-11.5.5.AppImage",
+        "icon": "aichat-ui",
+        "category": "Tools"
+    },
+    {
+        "name": "AITracker",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/estelwalks/aitracker/releases/download/v1.0.8/AITracker-Linux-x64.AppImage",
+        "icon": "aitracker",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Access_Auditor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dirmedmr-alt/ai-access-auditor/releases/download/v1.0.22/AI-Access-Auditor-1.0.22-x86_64.AppImage",
+        "icon": "ai_access_auditor",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Agent_Session_Center",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/coding-by-feng/ai-agent-session-center/releases/download/v2.10.136/ai-agent-session-center-2.10.136-x86_64.AppImage",
+        "icon": "ai_agent_session_center",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Canvas",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/chadnickbok/ai-canvas/releases/download/v2026.617.8/AI-Canvas-2026.617.8-x86_64.AppImage",
+        "icon": "ai_canvas",
+        "category": "Graphics"
+    },
+    {
+        "name": "AI_Command_Center",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Hredo/ai-command-center/releases/download/v0.9.2/AI-Command-Center-0.9.2-linux-x86_64.AppImage",
+        "icon": "ai_command_center",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Gist",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yarin-zhang/AI-Gist/releases/download/v3.1.6/AI-Gist-3.1.6-linux.AppImage",
+        "icon": "ai_gist",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Music_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/pierrecinema/ai-music-studio/releases/download/v1.0.199/AIMusicStudio-1.0.199.AppImage",
+        "icon": "ai_music_studio",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AI_Shell_Desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Alexliwenhao/ai-shell-desktop/releases/download/v2.0.10-aishell.4/AI-Shell-Desktop-2.0.10-x86_64.AppImage",
+        "icon": "ai_shell_desktop",
+        "category": "Development"
+    },
+    {
+        "name": "AI_Toolbox",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/coulsontl/ai-toolbox/releases/download/v1.2.7/AI.Toolbox_1.2.7_amd64.AppImage",
+        "icon": "ai_toolbox",
+        "category": "Tools"
+    },
+    {
+        "name": "AI_Usage_Tracker",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/efekoca/ai-usage-tracker/releases/download/v2.0.0/AI-Usage-Tracker_2.0.0_x86_64.AppImage",
+        "icon": "ai_usage_tracker",
+        "category": "Tools"
+    },
+    {
+        "name": "AK820",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/hcristosm/ak820-linux/releases/download/v0.3.3/ak820-0.3.3-x86_64.AppImage",
+        "icon": "ak820",
+        "category": "Tools"
+    },
+    {
+        "name": "AKASHA",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AKASHAorg/Community/releases/download/0.7.2/AKASHA-0.7.2-x86_64.AppImage",
+        "icon": "akasha",
+        "category": "Network"
+    },
+    {
+        "name": "ALEAPP",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/abrignoni/ALEAPP/releases/download/v2026.5.1/ALEAPP-2026.5.1-linux-x64.AppImage",
+        "icon": "aleapp",
+        "category": "Tools"
+    },
+    {
+        "name": "AMVerge",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AMVerge-team/AMVerge/releases/download/v2.0.5/AMVerge_2.0.5_amd64.AppImage",
+        "icon": "amverge",
+        "category": "Tools"
+    },
+    {
+        "name": "ANT_Downloader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/anatasluo/ant/releases/download/1.3.6/ant-downloader-1.3.6-Linux-64.AppImage",
+        "icon": "ant_downloader",
+        "category": "Tools"
+    },
+    {
+        "name": "APIWeave",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Kaysharp42/apiweave/releases/download/v1.7.0/APIWeave-1.7.0-linux-x86_64.AppImage",
+        "icon": "apiweave",
+        "category": "Development"
+    },
+    {
+        "name": "APK_Editor_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kefir500/apk-editor-studio/releases/download/v1.7.2/apk-editor-studio_linux_1.7.2.AppImage",
+        "icon": "apk_editor_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "APK_Info_Plus",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/huanfeng/ApkInfoPlus/releases/download/v0.6.0/ApkInfoPlus-0.6.0-linux-x86_64.AppImage",
+        "icon": "apk_info_plus",
+        "category": "Development"
+    },
+    {
+        "name": "APS-Generator",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/trk20/APS_Generator/releases/download/v2.5.1/APS-Generator.AppImage",
+        "icon": "aps-generator",
+        "category": "Tools"
+    },
+    {
+        "name": "APhotoToolLibre",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aphototool/A-Photo-Tool-Libre/releases/download/v1.0.7-1/aphototoollibre_1.0.7-1_x86_64.AppImage",
+        "icon": "aphototoollibre",
+        "category": "Graphics"
+    },
+    {
+        "name": "AQW_Lodestar",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/andreassolli/aqw-lodestar/releases/download/v1.4.0/AQW-Lodestar-1.4.0-x86_64.AppImage",
+        "icon": "aqw_lodestar",
+        "category": "Game"
+    },
+    {
+        "name": "ARAnyM",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aranym/aranym/releases/download/ARANYM_2_2_0/ARAnyM-JIT-x86_64-2.2.0.AppImage",
+        "icon": "aranym",
+        "category": "Tools"
+    },
+    {
+        "name": "ARC",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/douglasjunior/agent-remote-control/releases/download/0.27.2/ARC-x86_64.AppImage",
+        "icon": "arc",
+        "category": "Development"
+    },
+    {
+        "name": "ARStack61850",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/masarray/arstack61850/releases/download/processbus-sim-dual-stable-20261105/ARStack-Studio-linux-x86_64.AppImage",
+        "icon": "arstack61850",
+        "category": "Tools"
+    },
+    {
+        "name": "ASAPS_New",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/sumo961/ASAPS_New/releases/download/v0.9.171/ASAPS-Builder-0.9.171-x86_64.AppImage",
+        "icon": "asaps_new",
+        "category": "Development"
+    },
+    {
+        "name": "ASGARDEX",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/asgardex/asgardex-desktop/releases/download/v1.48.0/ASGARDEX-1.48.0-linux.AppImage",
+        "icon": "asgardex",
+        "category": "Office"
+    },
+    {
+        "name": "AULA_Control",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/FaizAsta/Aula-Control/releases/download/v1.6.1/Aula-Control-x86_64.AppImage",
+        "icon": "aula_control",
+        "category": "Tools"
+    },
+    {
+        "name": "AWS_SSM_Manager",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/adityaraval/aws-ssm-manager/releases/download/v2.2.0/AWS.SSM.Manager-2.2.0.AppImage",
+        "icon": "aws_ssm_manager",
+        "category": "Development"
+    },
+    {
+        "name": "AYA",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/liriliri/aya/releases/download/v1.14.2/AYA-1.14.2-linux-x86_64.AppImage",
+        "icon": "aya",
+        "category": "Tools"
+    },
+    {
+        "name": "A_ME",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/amesh-dev/A.ME/releases/download/v1.3.1/A.ME-1.3.1-x86_64.AppImage",
+        "icon": "a_me",
+        "category": "Development"
+    },
+    {
+        "name": "Abbon",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/fhoudebert/abbon/releases/download/v1.2.5/Abbon-1.2.5-x86_64.AppImage",
+        "icon": "abbon",
+        "category": "Tools"
+    },
+    {
+        "name": "Abgeholt",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Speicherstadt/abgeholt/releases/download/v0.4.0/abgeholt-x86_64.AppImage",
+        "icon": "abgeholt",
+        "category": "Office"
+    },
+    {
+        "name": "Abject",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mempko/abject/releases/download/v0.16.26/Abject-0.16.26.AppImage",
+        "icon": "abject",
+        "category": "Tools"
+    },
+    {
+        "name": "AbracaDABra",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/KejPi/AbracaDABra/releases/download/v4.3.0/AbracaDABra-v4.3.0-x86_64.AppImage",
+        "icon": "abracadabra",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AbsentMotion",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Comett1225/AbsentMotion/releases/download/v5.7.1/AbsentMotion-5.7.1-linux-x86_64.AppImage",
+        "icon": "absentmotion",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "AccioLauncher",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ludvdber/AccioLauncher/releases/download/v1.6.1/AccioLauncher-x86_64.AppImage",
+        "icon": "acciolauncher",
+        "category": "Game"
+    },
+    {
+        "name": "Acestes_Agent",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BradPerbs/acestes-agent/releases/download/v3.5.1/AcestesAgent-x86_64.AppImage",
+        "icon": "acestes_agent",
+        "category": "Development"
+    },
+    {
+        "name": "Acpira",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/hotic/acpira/releases/download/v2.2.5/Acpira_2.2.5_amd64.AppImage",
+        "icon": "acpira",
+        "category": "Development"
+    },
+    {
+        "name": "Act_Dock",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/MohammedIbrahim8887/act-dock/releases/download/v0.2.8/ActDock-x86_64.AppImage",
+        "icon": "act_dock",
+        "category": "Development"
+    },
+    {
+        "name": "Adar",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mikelgarciaurbina/adar/releases/download/v0.42.1/Adar-0.42.1-linux-x86_64.AppImage",
+        "icon": "adar",
+        "category": "Development"
+    },
+    {
+        "name": "Adawat",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/motalim-ai/adawat/releases/download/v1.2.0/Adawat-x86_64.AppImage",
+        "icon": "adawat",
+        "category": "Tools"
+    },
+    {
+        "name": "Adiman",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ChaosTheChaotic/Adiman/releases/download/v1.3.7/Adiman-x86_64.AppImage",
+        "icon": "adiman",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Advanced_Rest_Client",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/advanced-rest-client/arc-electron/releases/download/v17.0.9/arc-linux-17.0.9-x86_64.AppImage",
+        "icon": "advanced_rest_client",
+        "category": "Development"
+    },
+    {
+        "name": "Adventure_Mods",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/astrovm/AdventureMods/releases/download/v1.4.0/AdventureMods-v1.4.0-x86_64.AppImage",
+        "icon": "adventure_mods",
+        "category": "Game"
+    },
+    {
+        "name": "Aegis",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BubbleBrainBB/Aegis/releases/download/v0.1.16/Aegis-0.1.16-linux-x86_64.AppImage",
+        "icon": "aegis",
+        "category": "Development"
+    },
+    {
         "name": "Archive_Manager_7z",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
@@ -125,6 +605,470 @@
         "desc": "AppImage Package",
         "url": "https://www.bemined.com/download/Bemined-x86_64.AppImage",
         "icon": "bemined",
+        "category": "Game"
+    },
+    {
+        "name": "Billme",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bl4ckh4nd/billme/releases/download/v0.4.0/Billme.Pro-0.4.0.AppImage",
+        "icon": "billme",
+        "category": "Tools"
+    },
+    {
+        "name": "BingWallpaperLib",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/pandaligx/bing-wallpaper-lib/releases/download/v0.3.4/BingWallpaperLib-latest-x86_64.AppImage",
+        "icon": "bingwallpaperlib",
+        "category": "Tools"
+    },
+    {
+        "name": "BioManager",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/gaspolymerase/biomanager/releases/download/v3.6.3/BioManager-Linux.AppImage",
+        "icon": "biomanager",
+        "category": "Tools"
+    },
+    {
+        "name": "Biplanes_Revival",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/regular-dev/biplanes-revival/releases/download/v1.2.1/BiplanesRevival-v1.2.1-x86_64.AppImage",
+        "icon": "biplanes_revival",
+        "category": "Game"
+    },
+    {
+        "name": "BirdNET_Analyzer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/birdnet-team/BirdNET-Analyzer/releases/download/v3.0.0/BirdNET-Analyzer-3.0.0-linux_x86_64.AppImage",
+        "icon": "birdnet_analyzer",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Birda_GUI",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tphakala/birda-gui/releases/download/v1.2.1/Birda-GUI-1.2.1-linux-x86_64.AppImage",
+        "icon": "birda_gui",
+        "category": "Tools"
+    },
+    {
+        "name": "Birdman64",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/NoahVl/Birdman64/releases/download/v1.5.1/Birdman64-x86_64.AppImage",
+        "icon": "birdman64",
+        "category": "Game"
+    },
+    {
+        "name": "Birds_Kitchen",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/fredserva/birdskitchen/releases/download/v0.8.3/Birds-Kitchen-0.8.3.AppImage",
+        "icon": "birds_kitchen",
+        "category": "Tools"
+    },
+    {
+        "name": "Biscuit",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/agata/dl.biscuit/releases/download/2.2.15/Biscuit-2.2.15.AppImage",
+        "icon": "biscuit",
+        "category": "Network"
+    },
+    {
+        "name": "BitBox",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BitBoxSwiss/bitbox-wallet-app/releases/download/v4.53.2/BitBox-4.53.2-x86_64.AppImage",
+        "icon": "bitbox",
+        "category": "Network"
+    },
+    {
+        "name": "BitChord-X",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AnGorRoc/BitChord-X/releases/download/v1.10.4/BitChord-1.10.4-x86_64.AppImage",
+        "icon": "bitchord-x",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "BitSpring",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/crash2bash/bitspring/releases/download/v0.27.1/BitSpring-linux.AppImage",
+        "icon": "bitspring",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Bitchord_Desktop_Revived",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases/download/v4.0.0/bitchord-4.0.0-linux-x86_64.AppImage",
+        "icon": "bitchord_desktop_revived",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Bittorium_Wallet",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mtl1979/bittorium-gui/releases/download/v2.0.5/Bittorium_Wallet-x86_64.AppImage",
+        "icon": "bittorium_wallet",
+        "category": "Office"
+    },
+    {
+        "name": "Bitwarden",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-x86_64.AppImage",
+        "icon": "bitwarden",
+        "category": "Tools"
+    },
+    {
+        "name": "Bitwarden_Connector",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bitwarden/directory-connector/releases/download/v2026.11.0/Bitwarden-Connector-2026.11.0-x86_64.AppImage",
+        "icon": "bitwarden_connector",
+        "category": "Tools"
+    },
+    {
+        "name": "BizLink",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/remyweinstein/bizlink/releases/download/v0.11.3/BizLink-0.11.3-x86_64.AppImage",
+        "icon": "bizlink",
+        "category": "Network"
+    },
+    {
+        "name": "Black_Chocobo",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/sithlord48/blackchocobo/releases/download/continuous/Black_Chocobo-continuous-x86_64.AppImage",
+        "icon": "black_chocobo",
+        "category": "Tools"
+    },
+    {
+        "name": "BladeVault",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/dedkola/bladevault/releases/download/v2.8.1/BladeVault.AppImage",
+        "icon": "bladevault",
+        "category": "Tools"
+    },
+    {
+        "name": "Blanc",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bnfy/blanc/releases/download/v1.56.1/Blanc-1.56.1.AppImage",
+        "icon": "blanc",
+        "category": "Network"
+    },
+    {
+        "name": "BlankClean",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/tbhworld/BlankClean/releases/download/v1.6.2/BlankClean_1.6.2_amd64.AppImage",
+        "icon": "blankclean",
+        "category": "Tools"
+    },
+    {
+        "name": "Blast_Corps",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Doridian/DozerEncore/releases/download/v0.12.1/dozerencore-x86_64.AppImage",
+        "icon": "blast_corps",
+        "category": "Game"
+    },
+    {
+        "name": "BlindRadio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/serrebidev/blindradio/releases/download/v0.3.40/BlindRadio.AppImage",
+        "icon": "blindradio",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "Blink1Control2",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-linux-x86_64.AppImage",
+        "icon": "blink1control2",
+        "category": "Tools"
+    },
+    {
+        "name": "BlinkDisk",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/blinkdisk/blinkdisk/releases/download/v2.1.1/BlinkDisk-Linux-x86_64.AppImage",
+        "icon": "blinkdisk",
+        "category": "Tools"
+    },
+    {
+        "name": "Blizzard_4",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/danielfspencer/blizzard-4/releases/download/v1.5.0/blizzard-4-v1.5.0-linux.AppImage",
+        "icon": "blizzard_4",
+        "category": "Tools"
+    },
+    {
+        "name": "Blockbench",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4.AppImage",
+        "icon": "blockbench",
+        "category": "Tools"
+    },
+    {
+        "name": "Blockheads_PC",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Blockheads-Club/blockheads-pc/releases/download/v0.7.1/Blockheads.PC_0.7.1_amd64.AppImage",
+        "icon": "blockheads_pc",
+        "category": "Tools"
+    },
+    {
+        "name": "Bloks",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/eoscafe/bloks-desktop/releases/download/2.0.0/Bloks-Linux-2.0.0.AppImage",
+        "icon": "bloks",
+        "category": "Tools"
+    },
+    {
+        "name": "Bloodborne_Android_Rebuild_Tool",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ducvd89/Bloodborne-android-rebuild-tool/releases/download/v1.3.0/Bloodborne-Android-Rebuild-Tool-x86_64.AppImage",
+        "icon": "bloodborne_android_rebuild_tool",
+        "category": "Tools"
+    },
+    {
+        "name": "BloomRPC",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bloomrpc/bloomrpc/releases/download/1.5.3/BloomRPC-1.5.3.AppImage",
+        "icon": "bloomrpc",
+        "category": "Tools"
+    },
+    {
+        "name": "Bloume_Studio",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/BloumeSAS/bloume-studio-app/releases/download/v1.9.2/Bloume.Studio_1.9.2_amd64.AppImage",
+        "icon": "bloume_studio",
+        "category": "Tools"
+    },
+    {
+        "name": "Blowfish",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/kremalicious/blowfish/releases/download/v1.6.0/Blowfish-1.6.0.AppImage",
+        "icon": "blowfish",
+        "category": "Office"
+    },
+    {
+        "name": "Blue_Baton",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/enfp-dev-studio/blue-baton/releases/download/v0.7.11/Blue.Baton_0.7.11_amd64.AppImage",
+        "icon": "blue_baton",
+        "category": "Tools"
+    },
+    {
+        "name": "Blue_Compressor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/redn3/blue-compressor/releases/download/v1.0.1/Blue-Compressor_1.0.1_Linux_x64.AppImage",
+        "icon": "blue_compressor",
+        "category": "Tools"
+    },
+    {
+        "name": "BluetoothDeviceControl",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/thedevnull/BluetoothDeviceControl/releases/download/AppImage/BluetoothDeviceControl-x86_64.AppImage",
+        "icon": "bluetoothdevicecontrol",
+        "category": "Tools"
+    },
+    {
+        "name": "Blurfer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ItsBlurf/Blurfer/releases/download/v2.0/Blurfer-x86_64.AppImage",
+        "icon": "blurfer",
+        "category": "Network"
+    },
+    {
+        "name": "Board_Game_Star",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/RyanMcMahon/BoardGameStar/releases/download/v0.2.0/boardgamestar-0.2.0.AppImage",
+        "icon": "board_game_star",
+        "category": "Game"
+    },
+    {
+        "name": "Bodhi",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bodhiproject/bodhi-app/releases/download/0.9.0/Bodhi-0.9.0-c0-d3-x86_64-testnet.AppImage",
+        "icon": "bodhi",
+        "category": "Tools"
+    },
+    {
+        "name": "Boladao",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/aekasota/BOLADAO/releases/download/v2.1.1/Boladao-linux-x86_64.AppImage",
+        "icon": "boladao",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "BoltTorrent",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Piwqust/BoltTorrent/releases/download/v2.9.0/bolttorrent-linux-x86_64.AppImage",
+        "icon": "bolttorrent",
+        "category": "Network"
+    },
+    {
+        "name": "Boofer",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/SayroAlt/Boofer/releases/download/v0.7.0/Boofer_0.7.0_amd64.AppImage",
+        "icon": "boofer",
+        "category": "Development"
+    },
+    {
+        "name": "Book_Manager",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bdTechies/book-manager/releases/download/v1.0.1/book-manager-1.0.1-x86_64.AppImage",
+        "icon": "book_manager",
+        "category": "Tools"
+    },
+    {
+        "name": "Boomerang_Tracker",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/LucieTheFool/boomerang-tracker/releases/download/v0.8.2/Boomerang-Tracker-0.8.2-x86_64.AppImage",
+        "icon": "boomerang_tracker",
+        "category": "Game"
+    },
+    {
+        "name": "Booth",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/stepupgaming/booth/releases/download/v0.6.0/Booth-linux.AppImage",
+        "icon": "booth",
+        "category": "Tools"
+    },
+    {
+        "name": "Boreal",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/windgatesh/windgate/releases/download/v1.1.0/boreal-1.1.0-linux-x86_64.AppImage",
+        "icon": "boreal",
+        "category": "Network"
+    },
+    {
+        "name": "BossCat",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/langty-lty/bosscat/releases/download/v0.9.14/BossCat_0.9.14_amd64.AppImage",
+        "icon": "bosscat",
+        "category": "Tools"
+    },
+    {
+        "name": "Botloft",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/httpsphl/botloft/releases/download/v0.27.0/Botloft_0.27.0_amd64.AppImage",
+        "icon": "botloft",
+        "category": "Tools"
+    },
+    {
+        "name": "BottleBats",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ZeusWPI/MOZAIC/releases/download/0.4.0/bottlebats-0.4.0-x86_64.AppImage",
+        "icon": "bottlebats",
+        "category": "Game"
+    },
+    {
+        "name": "Brackets",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/brackets-userland/brackets-electron/releases/download/v1.10.3/brackets-electron-1.10.3-x86_64.AppImage",
+        "icon": "brackets",
+        "category": "Tools"
+    },
+    {
+        "name": "BrainWaves",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/makebrainwaves/BrainWaves/releases/download/v1.2.1/BrainWaves-1.2.1.AppImage",
+        "icon": "brainwaves",
+        "category": "Development"
+    },
+    {
+        "name": "Braincup",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/SimonSchubert/Braincup/releases/download/v3.9.1/Braincup-3.9.1-linux.AppImage",
+        "icon": "braincup",
+        "category": "Game"
+    },
+    {
+        "name": "Bramble",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/bramble-sh/bramble/releases/download/0.30.0-desktop/Bramble_0.30.0_amd64.AppImage",
+        "icon": "bramble",
+        "category": "Tools"
+    },
+    {
+        "name": "Branchdial",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/ShapeTwo-2/Branchdial/releases/download/v1.1.0/Branchdial_1.1.0_amd64.AppImage",
+        "icon": "branchdial",
+        "category": "Development"
+    },
+    {
+        "name": "Brave_Browser",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/srevinsaju/Brave-AppImage/releases/download/v1.101.68/Brave-stable-v1.101.68-x86_64.AppImage",
+        "icon": "brave_browser",
+        "category": "Network"
+    },
+    {
+        "name": "Breader",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/breeze2/breader/releases/download/v2.2.2/Breader-2.2.2.AppImage",
+        "icon": "breader",
+        "category": "Network"
+    },
+    {
+        "name": "BreathOfFire2SNESRecomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/rages4calm/BreathOfFire2SNESRecomp/releases/download/v0.5.6/BreathOfFire2-0.5.6-Linux-x64.AppImage",
+        "icon": "breathoffire2snesrecomp",
+        "category": "Game"
+    },
+    {
+        "name": "BreathOfFireSNESRecomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.3.33/BreathOfFire-0.3.33-Linux-x64.AppImage",
+        "icon": "breathoffiresnesrecomp",
         "category": "Game"
     },
     {
@@ -182,6 +1126,22 @@
         "url": "https://donutsdelivery.online/download-donutstudio/files/DonutStudio-x86_64.AppImage",
         "icon": "donutstudio",
         "category": "AudioVideo"
+    },
+    {
+        "name": "EVE_Online_Tooling",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/th-lange/eve-online-tooling/releases/download/v0.85.1/EVE.Online.Tooling_0.85.1_amd64.AppImage",
+        "icon": "eve_online_tooling",
+        "category": "Tools"
+    },
+    {
+        "name": "Eaon_Desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/eaonlabs/eaon-desktop/releases/download/v2026.8.0/Eaon-2026.8.0.AppImage",
+        "icon": "eaon_desktop",
+        "category": "Tools"
     },
     {
         "name": "Emacs",
@@ -360,284 +1320,356 @@
         "category": "Network"
     },
     {
-        "name": "document-ai-assistant",
+        "name": "ai-bot-workspace",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/linhut/document-ai-assistant/releases/download/v1.6.1/doc-optimizer-v1.6.1-x86_64.AppImage",
-        "icon": "document-ai-assistant",
-        "category": "Office"
-    },
-    {
-        "name": "dojo-learn",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/UnsyncLabs/dojo-learn/releases/download/v0.5.1/Dojo_0.5.1_amd64.AppImage",
-        "icon": "dojo-learn",
-        "category": "Tools"
-    },
-    {
-        "name": "doom-ascii",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/wojciech-graj/doom-ascii/releases/download/v0.3.2/doom-ascii-0.3.2-x86_64.AppImage",
-        "icon": "doom-ascii",
-        "category": "Game"
-    },
-    {
-        "name": "dopeIPTV",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/slimture/dopeIPTV/releases/download/v2.0.3/dopeIPTV-2.0.3-x86_64.AppImage",
-        "icon": "dopeiptv",
-        "category": "AudioVideo"
-    },
-    {
-        "name": "dosbox-automation",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/dosbox-automation/dosbox-automation/releases/download/v0.85.1/dosbox-automation-0.85.1-7567ec4-x86_64-compat.AppImage",
-        "icon": "dosbox-automation",
-        "category": "Game"
-    },
-    {
-        "name": "dota2-mod-manager",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/dota2modmanager/dota2-mod-manager/releases/download/v6.4.0/Dota-2-Mod-Manager.AppImage",
-        "icon": "dota2-mod-manager",
-        "category": "Game"
-    },
-    {
-        "name": "dotagents-mono",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/aj47/dotagents-mono/releases/download/v1.2/DotAgents-1.2.0-x86_64.AppImage",
-        "icon": "dotagents-mono",
-        "category": "Tools"
-    },
-    {
-        "name": "dotline",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/thedogecraft/dotline/releases/download/v0.8.0/dotline-0.8.0.AppImage",
-        "icon": "dotline",
-        "category": "Tools"
-    },
-    {
-        "name": "dotsafe",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/starc007/dotsafe/releases/download/v0.2.2/dotsafe-0.2.2-x86_64.AppImage",
-        "icon": "dotsafe",
-        "category": "Tools"
-    },
-    {
-        "name": "dpanahub-rdm",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/crtgamers/dpanahub-rdm/releases/download/v1.9.0/Dpana.Hub.ROM.Download.Manager-1.9.0.AppImage",
-        "icon": "dpanahub-rdm",
-        "category": "Tools"
-    },
-    {
-        "name": "dpcc-harness",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/DUNHKpcc/dpcc-harness/releases/download/v3.2.0/PccAgent-3.2.0.AppImage",
-        "icon": "dpcc-harness",
+        "url": "https://github.com/jmerle/ai-bot-workspace/releases/download/v2.4.3/ai-bot-workspace-2.4.3-x86_64.AppImage",
+        "icon": "ai-bot-workspace",
         "category": "Development"
     },
     {
-        "name": "drafter",
+        "name": "ai-code-fusion",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/sarenkaido/Drafter/releases/download/v1.5.1/Daftar-Linux-x86_64.AppImage",
-        "icon": "drafter",
+        "url": "https://github.com/codingworkflow/ai-code-fusion/releases/download/v0.2.0/ai-code-fusion-0.2.0.AppImage",
+        "icon": "ai-code-fusion",
+        "category": "Tools"
+    },
+    {
+        "name": "ai-opensubtitles-desktop-client",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/iceman1010/ai-opensubtitles-desktop-client/releases/download/v1.15.6/AI.Opensubtitles.com.Client.AppImage",
+        "icon": "ai-opensubtitles-desktop-client",
+        "category": "AudioVideo"
+    },
+    {
+        "name": "alr2appimage",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/mgrojo/alr2appimage/releases/download/v1.1.1/alr2appimage-1.1.1-x86_64.AppImage",
+        "icon": "alr2appimage",
+        "category": "Tools"
+    },
+    {
+        "name": "altair",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x86_64_linux.AppImage",
+        "icon": "altair",
+        "category": "Development"
+    },
+    {
+        "name": "alttp-dx",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/YeOldPress/alttp-dx/releases/download/v1.8.2/alttp-dx-v1.8.2-x86_64.AppImage",
+        "icon": "alttp-dx",
+        "category": "Game"
+    },
+    {
+        "name": "alttp-zig",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/YeOldPress/alttp-dx/releases/download/v1.8.2/alttp-dx-v1.8.2-x86_64.AppImage",
+        "icon": "alttp-zig",
+        "category": "Game"
+    },
+    {
+        "name": "anclav",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/anclav-dev/anclav/releases/download/v0.4.1/anclav-0.4.1-linux-x86_64.AppImage",
+        "icon": "anclav",
+        "category": "Development"
+    },
+    {
+        "name": "android-messages-desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/chrisknepper/android-messages-desktop/releases/download/v3.1.0/Android-Messages-3.1.0.AppImage",
+        "icon": "android-messages-desktop",
+        "category": "Network"
+    },
+    {
+        "name": "ani2xcursor",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/yuzujr/ani2xcursor/releases/download/v1.7.1/ani2xcursor-v1.7.1-linux-x86_64.AppImage",
+        "icon": "ani2xcursor",
+        "category": "Tools"
+    },
+    {
+        "name": "antimicroX",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AntiMicroX/antimicrox/releases/download/3.6.2/AntiMicroX-debug-x86_64.AppImage",
+        "icon": "antimicrox",
+        "category": "Tools"
+    },
+    {
+        "name": "anymodel_bot",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.54/anymodel-bot-0.1.54-linux-x86_64.AppImage",
+        "icon": "anymodel_bot",
+        "category": "Tools"
+    },
+    {
+        "name": "ao",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/klaudiosinani/ao/releases/download/v6.9.0/ao-6.9.0-x86_64.AppImage",
+        "icon": "ao",
         "category": "Office"
     },
     {
-        "name": "draw.io",
+        "name": "apollo-patcher",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/jgraph/drawio-desktop/releases/download/v33.0.9/drawio-x86_64-33.0.9.AppImage",
-        "icon": "draw.io",
+        "url": "https://github.com/bucanero/apollo-patcher/releases/download/v2.5.0/ApolloSavePatcher-2.5.0-linux-x86_64.AppImage",
+        "icon": "apollo-patcher",
+        "category": "Tools"
+    },
+    {
+        "name": "app-finance",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/lyskouski/app-finance/releases/download/v8.8.1/Fingrom-8.8.1-x86_64.AppImage",
+        "icon": "app-finance",
+        "category": "Tools"
+    },
+    {
+        "name": "app",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AroCrypt/app/releases/download/v0.10.1/AroCrypt-0.10.1.AppImage",
+        "icon": "app",
+        "category": "Tools"
+    },
+    {
+        "name": "appimagetool",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage",
+        "icon": "appimagetool",
+        "category": "Development"
+    },
+    {
+        "name": "appium-desktop",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/appium/appium-desktop/releases/download/v1.22.3-4/Appium-Server-GUI-linux-1.22.3-4.AppImage",
+        "icon": "appium-desktop",
+        "category": "Development"
+    },
+    {
+        "name": "ar-recomp",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/DerrickGold/ar-recomp/releases/download/v1.0.0/ActRaiserRecompBuilder-v1.0.0-linux-x64.AppImage",
+        "icon": "ar-recomp",
+        "category": "Game"
+    },
+    {
+        "name": "armGBA",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqGBA/releases/download/v2.6.1/arqGBA-2.6.1-x86_64.AppImage",
+        "icon": "armgba",
+        "category": "Game"
+    },
+    {
+        "name": "arokiyam-app",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/anburocky3/arokiyam-app/releases/download/v1.5.0/arokiyam-1.5.0.AppImage",
+        "icon": "arokiyam-app",
+        "category": "Tools"
+    },
+    {
+        "name": "arqGBA",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqGBA/releases/download/v2.6.1/arqGBA-2.6.1-x86_64.AppImage",
+        "icon": "arqgba",
+        "category": "Game"
+    },
+    {
+        "name": "arqN64",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqN64/releases/download/v1.9.3/arqN64-1.9.3-x86_64.AppImage",
+        "icon": "arqn64",
+        "category": "Game"
+    },
+    {
+        "name": "arqNES",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqNES/releases/download/v1.8/arqNES-1.8-x86_64.AppImage",
+        "icon": "arqnes",
+        "category": "Game"
+    },
+    {
+        "name": "arqPSX",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqPSX/releases/download/v1.3/arqPSX-1.3-x86_64.AppImage",
+        "icon": "arqpsx",
+        "category": "Game"
+    },
+    {
+        "name": "arqSNES",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/Arqulation/arqSNES/releases/download/v1.3/arqSNES-x86_64.AppImage",
+        "icon": "arqsnes",
+        "category": "Game"
+    },
+    {
+        "name": "artifactize",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/lhj6102/artifactize/releases/download/v0.38.1/artifactize-desktop-v0.38.1-x86_64-unknown-linux-gnu.AppImage",
+        "icon": "artifactize",
+        "category": "Development"
+    },
+    {
+        "name": "ascii-smash",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/saxonmurray85-ops/asciismash/releases/download/v1.2.0/ascii-smash-1.2.0.AppImage",
+        "icon": "ascii-smash",
         "category": "Graphics"
     },
     {
-        "name": "drig-race-driver",
+        "name": "asyar",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/PipeKnight/drig-race-driver/releases/download/v0.1.4/DRIG-v0.1.4-linux-x86_64.AppImage",
-        "icon": "drig-race-driver",
-        "category": "Game"
+        "url": "https://github.com/Xoshbin/asyar/releases/download/v0.1.2/asyar_0.1.2_amd64.AppImage",
+        "icon": "asyar",
+        "category": "Tools"
     },
     {
-        "name": "dsd-neo",
+        "name": "attu",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/arancormonk/dsd-neo/releases/download/v2.14.1/dsd-neo-linux-x86_64-portable-v2.14.1.AppImage",
-        "icon": "dsd-neo",
+        "url": "https://github.com/zilliztech/attu/releases/download/v3.2.0/attu-3.2.0-x86_64.AppImage",
+        "icon": "attu",
+        "category": "Development"
+    },
+    {
+        "name": "audex-player",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/MishaSok/audex-player/releases/download/v1.2.2/Audex-1.2.2.AppImage",
+        "icon": "audex-player",
         "category": "AudioVideo"
     },
     {
-        "name": "dsh-app",
+        "name": "auralyne",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/JochenYang/dsh-app/releases/download/v0.21.6/DSH-APP-0.21.6.AppImage",
-        "icon": "dsh-app",
-        "category": "Development"
-    },
-    {
-        "name": "dsh-codex-desktop",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/MichengAI/dsh-codex-desktop/releases/download/v1.0.106/dsh-codex-desktop-1.0.106-linux-x86_64.AppImage",
-        "icon": "dsh-codex-desktop",
+        "url": "https://github.com/auralyne/auralyne/releases/download/auralyne-release-0.2.3/auralyne_0.2.3_aarch64.AppImage",
+        "icon": "auralyne",
         "category": "Tools"
     },
     {
-        "name": "dsh-desktop",
+        "name": "autobyteus-workspace",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/ffyfox/dsh-desktop-linux/releases/download/v0.4.0alpha1/deepseek-harness-0.4.0-alpha.1-linux-x86_64-unsigned.AppImage",
-        "icon": "dsh-desktop",
-        "category": "Development"
-    },
-    {
-        "name": "dukto",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/cpuuntery/dukto/releases/download/Latest/dukto-6.0-1-x86_64.AppImage",
-        "icon": "dukto",
+        "url": "https://github.com/AutoByteus/autobyteus-workspace/releases/download/v1.5.20/AutoByteus_personal_linux-x64-1.5.20.AppImage",
+        "icon": "autobyteus-workspace",
         "category": "Tools"
     },
     {
-        "name": "dvdisaster",
+        "name": "autoremesher",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/speed47/dvdisaster/releases/download/v0.79.10-pl6/dvdisaster-v0.79.10-pl6-x86_64.AppImage",
-        "icon": "dvdisaster",
+        "url": "https://github.com/huxingyi/autoremesher/releases/download/1.2.0/autoremesher-1.2.0.AppImage",
+        "icon": "autoremesher",
+        "category": "Graphics"
+    },
+    {
+        "name": "avogadro",
+        "summary": "AppImage Package",
+        "desc": "AppImage Package",
+        "url": "https://github.com/OpenChemistry/avogadrolibs/releases/download/2.1.0/Avogadro2-x86_64.AppImage",
+        "icon": "avogadro",
         "category": "Tools"
     },
     {
-        "name": "eBIRForms",
+        "name": "avogadroapp",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/betterebirforms/ebirforms/releases/download/v0.2.5/Offline_eBIRForms_Package_v7.9.6.2.1_Linux_x86_64.AppImage",
-        "icon": "ebirforms",
-        "category": "Office"
-    },
-    {
-        "name": "eDEX-UI",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/GitSquared/edex-ui/releases/download/v2.2.8/eDEX-UI-Linux-x86_64.AppImage",
-        "icon": "edex-ui",
+        "url": "https://github.com/OpenChemistry/avogadroapp/releases/download/2.1.0/Avogadro2-x86_64.AppImage",
+        "icon": "avogadroapp",
         "category": "Tools"
     },
     {
-        "name": "eNoseAnnotator",
+        "name": "axiom-os",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/Tilagiho/eNoseAnnotator/releases/download/v1.4.6/eNoseAnnotator-v1.4.6-x86_64.AppImage",
-        "icon": "enoseannotator",
+        "url": "https://github.com/someone0here/axiom-os/releases/download/v2.1.0/AXIOM.OS-2.0.1.AppImage",
+        "icon": "axiom-os",
         "category": "Tools"
     },
     {
-        "name": "eOSVC",
+        "name": "bakasub",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/bedrich-schindler/e-osvc/releases/download/v1.1.0/eOSVC-1.1.0.AppImage",
-        "icon": "eosvc",
-        "category": "Tools"
+        "url": "https://github.com/lsilvatti/bakasub/releases/download/v1.4.1/bakasub-1.4.1.AppImage",
+        "icon": "bakasub",
+        "category": "AudioVideo"
     },
     {
-        "name": "eXtrema",
+        "name": "base",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/esternin/eXtrema/releases/download/v4.7.0/eXtrema-x86_64.AppImage",
-        "icon": "extrema",
-        "category": "Tools"
-    },
-    {
-        "name": "ebalistyka",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/o-murphy/ebalistyka/releases/download/v0.1.22/ebalistyka-x86_64.AppImage",
-        "icon": "ebalistyka",
-        "category": "Tools"
-    },
-    {
-        "name": "ebloid_desktop",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/nikitagk22/ebloid_desktop/releases/download/v0.3.4/Ebloid_0.3.4_amd64.AppImage",
-        "icon": "ebloid_desktop",
-        "category": "Tools"
-    },
-    {
-        "name": "ecode",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/SpartanJ/ecode/releases/download/ecode-0.9.0/ecode-linux-0.9.0-x86_64.AppImage",
-        "icon": "ecode",
-        "category": "Tools"
-    },
-    {
-        "name": "edge",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/jersobh/edge/releases/download/v0.16.1/EdgeScale-0.16.1-x86_64.AppImage",
-        "icon": "edge",
+        "url": "https://github.com/blue-nebula/base/releases/download/v1.6.1/Blue_Nebula-v1.6.1-x86_64.AppImage",
+        "icon": "base",
         "category": "Game"
     },
     {
-        "name": "ekstre-desktop",
+        "name": "basic256",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/atomdeniz/ekstre-desktop/releases/download/v0.4.2/Ekstre_0.4.2_amd64.AppImage",
-        "icon": "ekstre-desktop",
-        "category": "Office"
-    },
-    {
-        "name": "elcalc",
-        "summary": "AppImage Package",
-        "desc": "AppImage Package",
-        "url": "https://github.com/elcalc/elcalc/releases/download/6.1.3/elcalc-6.1.3.AppImage",
-        "icon": "elcalc",
+        "url": "https://github.com/uglymike17/basic256/releases/download/v2.4.0/BASIC256-Linux-x86_64.AppImage",
+        "icon": "basic256",
         "category": "Tools"
     },
     {
-        "name": "elecdex",
+        "name": "bat",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/kurouna/elecdex/releases/download/v0.1.13/elecdex-linux-x86_64-0.1.13.AppImage",
-        "icon": "elecdex",
+        "url": "https://github.com/ka11den/bat/releases/download/v0.2.0/bat_0.2.0_amd64.AppImage",
+        "icon": "bat",
         "category": "Tools"
     },
     {
-        "name": "electron-object-builder",
+        "name": "baum",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/valerioleite/electron-object-builder/releases/download/v0.1.0/Object.Builder-0.1.0.AppImage",
-        "icon": "electron-object-builder",
+        "url": "https://github.com/baum-ai/baum/releases/download/v0.4.0/baum-desktop-linux-amd64.AppImage",
+        "icon": "baum",
         "category": "Development"
     },
     {
-        "name": "electron-vvt",
+        "name": "bawkterm",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/xuxiaowei-com-cn/electron-vvt/releases/download/v0.0.2/electron-vvt-0.0.2-linux-x86_64.AppImage",
-        "icon": "electron-vvt",
-        "category": "Tools"
+        "url": "https://github.com/juddisjudd/bawkterm/releases/download/v0.9.13/bawkterm-0.9.13.AppImage",
+        "icon": "bawkterm",
+        "category": "Network"
     },
     {
-        "name": "electron-wechat",
+        "name": "bb-imager-gui",
         "summary": "AppImage Package",
         "desc": "AppImage Package",
-        "url": "https://github.com/eNkru/freechat/releases/download/v1.0.0/electron-wechat-1.0.0-x86_64.AppImage",
-        "icon": "electron-wechat",
-        "category": "Network"
+        "url": "https://github.com/beagleboard/bb-imager-rs/releases/download/1.0.23/BeagleBoard_Imager-1.0.23-x86_64.AppImage",
+        "icon": "bb-imager-gui",
+        "category": "Tools"
     },
     {
         "name": "jsBudbrainAssemblerIDE",
